@@ -47,7 +47,7 @@
         {
           "currency": "ARS",
           "date": "2026-10",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR"
@@ -71,9 +71,9 @@
         "fenólico",
         "apuntalamiento"
       ],
-      "text": "Encofrado con placa de fenólico de 18 mm, incluidos armado, apuntalamiento con puntales metálicos, aplicación de desmoldante, desencofrado y limpieza. Medido por metro cuadrado de superficie de contacto con el hormigón. Se acuña como partida independiente para los itemizados que abren la estructura en tres (hormigón, armadura y encofrado); en el itemizado corriente de vivienda va incorporada al metro cúbico de hormigón armado. No se localizó rendimiento de mano de obra en ninguna fuente pública argentina para esta partida: no se carga mano de obra hasta conseguirlo. Ningún organismo público argentino publica rendimientos (los pliegos fijan la forma de medición, pero el análisis de precio lo presenta el oferente).",
+      "text": "Encofrado con placa de fenólico de 18 mm, incluidos armado, apuntalamiento con puntales metálicos, aplicación de desmoldante, desencofrado y limpieza. Medido por metro cuadrado de superficie de contacto con el hormigón.",
       "unit": "m2",
-      "updatedAt": "2026-11-06T14:19:15.306Z",
+      "updatedAt": "2026-12-14T18:34:02.677Z",
       "verification": {
         "findings": [
           "execution_without_labor-399e5de39d2e9129"
@@ -83,5 +83,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

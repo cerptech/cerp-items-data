@@ -86,11 +86,11 @@
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-piso-de-cemento-alisado",
       "m": 5,
-      "p": 18109.85,
+      "p": 18380.32,
       "s": "Piso de cemento alisado",
       "u": "m2"
     },
@@ -106,16 +106,16 @@
       "g": [],
       "id": "wi-ar-piso-de-ceramico-esmaltado-51x51-cm",
       "m": 5,
-      "p": 56989.34,
+      "p": 57601.56,
       "s": "Piso de cerámico esmaltado 51x51 cm",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-piso-de-mosaico-granitico-30x30-cm",
       "m": 6,
-      "p": 56651.33,
+      "p": 59932.43,
       "s": "Piso de mosaico granítico 30x30 cm",
       "u": "m2"
     },
@@ -124,7 +124,7 @@
       "g": [],
       "id": "wi-ar-piso-de-porcelanato-60x60-cm",
       "m": 5,
-      "p": 68232.21,
+      "p": 68910.46,
       "s": "Piso de porcelanato 60x60 cm",
       "u": "m2"
     },
@@ -132,12 +132,12 @@
       "d": "2026-11",
       "g": [],
       "id": "wi-ar-piso-flotante-laminado-ac4-de-8-mm",
-      "m": 3,
-      "p": 58166.53,
+      "m": 4,
+      "p": 58783.55,
       "s": "Piso flotante laminado AC4 de 8 mm",
       "u": "m2"
     }
   ],
   "title": "Solados > Pisos",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

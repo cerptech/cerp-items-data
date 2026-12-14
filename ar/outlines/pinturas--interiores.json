@@ -2,24 +2,24 @@
   "key": "pinturas--interiores",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-pintura-al-latex-en-cielorrasos-tres-manos",
       "m": 4,
-      "p": 18562.65,
+      "p": 18838.94,
       "s": "Pintura al látex en cielorrasos, tres manos",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-pintura-al-latex-interior-tres-manos-con-enduido-previo",
       "m": 5,
-      "p": 19427.47,
+      "p": 19681.64,
       "s": "Pintura al látex interior, tres manos con enduido previo",
       "u": "m2"
     }
   ],
   "title": "Pinturas > Interiores",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

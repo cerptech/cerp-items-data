@@ -75,8 +75,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -84,12 +84,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 58454.51
+          "value": 58486.8
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -97,12 +97,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 59559.05
+          "value": 59591.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -110,12 +110,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 66199.07
+          "value": 66231.36
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -123,7 +123,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 68187.88
+          "value": 68220.18
         }
       ],
       "sources": [
@@ -138,9 +138,9 @@
       "tags": [
         "pavimentos"
       ],
-      "text": "Pavimento de hormigón elaborado-armado, espesor 15 cm-sobre sub base existente. ejecutado con moldes rígidos y regla…. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Pavimento de hormigón elaborado-armado, espesor 15 cm-sobre sub base existente. ejecutado con moldes rígidos y regla…. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.016Z",
+      "updatedAt": "2026-12-14T19:06:30.271Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -148,5 +148,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

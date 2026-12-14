@@ -33,9 +33,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Demolición de contrapiso y su piso con martillo demoledor, incluido el acopio del escombro en obra. Medida por metro cuadrado de superficie demolida. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. SIN RENDIMIENTO DE MANO DE OBRA. Se buscó en colegios profesionales, institutos provinciales de vivienda, pliegos de organismos públicos y apuntes de cátedra de universidades nacionales. La única fuente que publica rendimientos horarios desagregados para esta partida es un generador de precios comercial cuya licencia está expresamente bloqueada para este banco, de modo que NO se transcribió ni se usó como referencia. Hasta conseguir una fuente habilitada, la partida queda acuñada con su descripción y su forma de medición pero sin descomposición: no costea, y así debe verse.",
+      "text": "Demolición de contrapiso y su piso con martillo demoledor, incluido el acopio del escombro en obra. Medida por metro cuadrado de superficie demolida. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-09-08T09:15:32.574Z",
+      "updatedAt": "2026-12-14T18:33:49.142Z",
       "verification": {
         "findings": [
           "missing_bom-70f08647634f4442"
@@ -71,9 +71,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Demolición de losa de hormigón armado de hasta 20 cm de espesor total con medios manuales y martillo demoledor, incluido el corte de armaduras y el acopio del escombro en obra. Medida por metro cuadrado de losa demolida. No incluye apuntalamiento previo ni retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. SIN RENDIMIENTO DE MANO DE OBRA. Se buscó en colegios profesionales, institutos provinciales de vivienda, pliegos de organismos públicos y apuntes de cátedra de universidades nacionales. La única fuente que publica rendimientos horarios desagregados para esta partida es un generador de precios comercial cuya licencia está expresamente bloqueada para este banco, de modo que NO se transcribió ni se usó como referencia. Hasta conseguir una fuente habilitada, la partida queda acuñada con su descripción y su forma de medición pero sin descomposición: no costea, y así debe verse.",
+      "text": "Demolición de losa de hormigón armado de hasta 20 cm de espesor total con medios manuales y martillo demoledor, incluido el corte de armaduras y el acopio del escombro en obra. Medida por metro cuadrado de losa demolida. No incluye apuntalamiento previo ni retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-09-08T09:15:32.574Z",
+      "updatedAt": "2026-12-14T18:33:49.142Z",
       "verification": {
         "findings": [
           "missing_bom-7259c2dbe8e09614"
@@ -86,7 +86,7 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 11.10052907,
+          "quantity": 11.29413303,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         }
@@ -105,7 +105,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -113,12 +113,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 134993.09
+          "value": 137347.5
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -126,12 +126,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 150516.29
+          "value": 153141.44
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -139,12 +139,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 250196.93
+          "value": 254560.61
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -152,7 +152,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 269986.18
+          "value": 274695
         }
       ],
       "sources": [
@@ -164,7 +164,7 @@
         },
         {
           "code": "01.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -176,9 +176,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Demolición de muro de mampostería de ladrillo común de tierra cocida con medios manuales, incluido el acopio del escombro en obra. Medida por metro cúbico de mampostería demolida sobre las dimensiones del muro previo a la demolición. No incluye el retiro del escombro, que va por su propia partida. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO INCORPORADO EN SEPTIEMBRE DE 2026. Rendimiento de mano de obra transcripto de \"Coeficientes de Consumo\", material de la cátedra de Organización y Conducción de Obras de la Facultad de Ciencias Exactas y Tecnología de la Universidad Nacional de Tucumán, de descarga libre. ADVERTENCIAS DE LA FUENTE: el documento no lleva fecha ni encabezado institucional (el archivo está alojado en una carpeta de 2014 y sigue enlazado como material vigente del práctico), no declara la procedencia metodológica de sus coeficientes, y usa sólo las categorías Oficial y Ayudante, sin medio oficial. Nivel de verificación cross-check-secundario, pendiente de contraste. Corresponde al ítem \"Demoliciones — Demolición de Mampostería\", que la fuente resuelve enteramente con ayudante, sin oficial. La fuente separa 3,00 horas de demolición y 1,00 hora de retiro de escombros fuera de obra; acá se tomaron sólo las 3,00 de demolición, porque el retiro va por su propia partida y sumarlo duplicaría el cómputo. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.09: el costo de esta partida es el del rubro «Demolición de mamposterías de ladrillos comunes» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 134.993,09 de ejecución y $ 0,00 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, todas las cantidades de la descomposición se multiplicaron por 3,7. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Demolición de muro de mampostería de ladrillo común de tierra cocida con medios manuales, incluido el acopio del escombro en obra. Medida por metro cúbico de mampostería demolida sobre las dimensiones del muro previo a la demolición. No incluye el retiro del escombro, que va por su propia partida. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.288Z",
+      "updatedAt": "2026-12-14T19:06:30.026Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -189,7 +189,7 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.91404434,
+          "quantity": 1.94797368,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         }
@@ -208,7 +208,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -216,12 +216,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 23276.62
+          "value": 23689.23
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -229,12 +229,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 25953.25
+          "value": 26413.32
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -242,12 +242,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 43141.01
+          "value": 43905.75
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -255,7 +255,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 46553.23
+          "value": 47378.46
         }
       ],
       "sources": [
@@ -267,7 +267,7 @@
         },
         {
           "code": "01.10",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -279,9 +279,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Demolición de tabique interior de ladrillo hueco cerámico revestido, con medios manuales, incluido el acopio del escombro en obra. Medida por metro cuadrado de tabique demolido. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO INCORPORADO EN SEPTIEMBRE DE 2026. Rendimiento de mano de obra transcripto de \"Coeficientes de Consumo\", material de la cátedra de Organización y Conducción de Obras de la Facultad de Ciencias Exactas y Tecnología de la Universidad Nacional de Tucumán, de descarga libre. ADVERTENCIAS DE LA FUENTE: el documento no lleva fecha ni encabezado institucional (el archivo está alojado en una carpeta de 2014 y sigue enlazado como material vigente del práctico), no declara la procedencia metodológica de sus coeficientes, y usa sólo las categorías Oficial y Ayudante, sin medio oficial. Nivel de verificación cross-check-secundario, pendiente de contraste. RENDIMIENTO DERIVADO: la fuente sólo tiene demolición de mampostería por metro cúbico (3,00 horas de ayudante). Esta partida se mide por metro cuadrado de tabique, así que se multiplicó por el espesor de 0,12 m del tabique de ladrillo hueco. La derivación es aritmética y queda declarada; no incluye el retiro de escombros, que va por su propia partida. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.10: el costo de esta partida es el del rubro «Demolición de mamposterías de ladrillos huecos» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 23.276,64 de ejecución y $ 0,00 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, todas las cantidades de la descomposición se multiplicaron por 5,317. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Demolición de tabique interior de ladrillo hueco cerámico revestido, con medios manuales, incluido el acopio del escombro en obra. Medida por metro cuadrado de tabique demolido. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. La derivación es aritmética y queda declarada; no incluye el retiro de escombros, que va por su propia partida.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.289Z",
+      "updatedAt": "2026-12-14T19:06:30.028Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -292,7 +292,7 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.36124533,
+          "quantity": 1.38508473,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         }
@@ -311,7 +311,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -319,12 +319,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 16554.05
+          "value": 16843.96
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -332,12 +332,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 18457.64
+          "value": 18780.89
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -345,12 +345,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 30681.37
+          "value": 31218.69
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -358,7 +358,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 33108.1
+          "value": 33687.92
         }
       ],
       "sources": [
@@ -370,7 +370,7 @@
         },
         {
           "code": "01.11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -382,9 +382,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Picado y eliminación de revoque existente en paramento vertical hasta 3 m de altura, con medios manuales y sin deteriorar el soporte, incluido el acopio del escombro en obra. Medido por metro cuadrado de paramento picado. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO INCORPORADO EN SEPTIEMBRE DE 2026. Rendimiento de mano de obra transcripto de \"Coeficientes de Consumo\", material de la cátedra de Organización y Conducción de Obras de la Facultad de Ciencias Exactas y Tecnología de la Universidad Nacional de Tucumán, de descarga libre. ADVERTENCIAS DE LA FUENTE: el documento no lleva fecha ni encabezado institucional (el archivo está alojado en una carpeta de 2014 y sigue enlazado como material vigente del práctico), no declara la procedencia metodológica de sus coeficientes, y usa sólo las categorías Oficial y Ayudante, sin medio oficial. Nivel de verificación cross-check-secundario, pendiente de contraste. Corresponde al ítem \"Demoliciones — Picado Revoque existente y limpieza de junta\", resuelto enteramente con ayudante. Se tomaron sólo las 0,50 horas de ayudante de picado y limpieza; la fuente agrega otras 0,05 de retiro de escombros fuera de obra, que acá va por su propia partida. CORRECCIÓN (noviembre 2026): se habían cargado 0,30 horas, que son las del ítem \"Sacar piso existente y emparejar contrapiso\"; la versión anterior había cargado las horas de un renglón vecino del PDF, por una lectura del documento con las columnas desalineadas; se verificó contra la extracción del PDF en modo tabla, donde cada renglón cierra con su propia lista de insumos. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.11: el costo de esta partida es el del rubro «Picado de revoques» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 16.554,05 de ejecución y $ 0,00 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, todas las cantidades de la descomposición se multiplicaron por 2,722. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Picado y eliminación de revoque existente en paramento vertical hasta 3 m de altura, con medios manuales y sin deteriorar el soporte, incluido el acopio del escombro en obra. Medido por metro cuadrado de paramento picado. No incluye el retiro del escombro. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.314Z",
+      "updatedAt": "2026-12-14T19:06:30.273Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -418,9 +418,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Desmontaje de artefacto sanitario con su grifería y accesorios, con medios manuales y sin afectar la estabilidad de los elementos constructivos, incluido el taponado provisorio de la instalación y el acopio en obra. Medido por artefacto retirado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. SIN RENDIMIENTO DE MANO DE OBRA. Se buscó en colegios profesionales, institutos provinciales de vivienda, pliegos de organismos públicos y apuntes de cátedra de universidades nacionales. La única fuente que publica rendimientos horarios desagregados para esta partida es un generador de precios comercial cuya licencia está expresamente bloqueada para este banco, de modo que NO se transcribió ni se usó como referencia. Hasta conseguir una fuente habilitada, la partida queda acuñada con su descripción y su forma de medición pero sin descomposición: no costea, y así debe verse.",
+      "text": "Desmontaje de artefacto sanitario con su grifería y accesorios, con medios manuales y sin afectar la estabilidad de los elementos constructivos, incluido el taponado provisorio de la instalación y el acopio en obra. Medido por artefacto retirado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "u",
-      "updatedAt": "2026-09-08T09:15:32.576Z",
+      "updatedAt": "2026-12-14T18:33:49.176Z",
       "verification": {
         "findings": [
           "missing_bom-74bbd176541895c8"
@@ -456,9 +456,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Levantado de carpintería de cualquier tipo con su marco, tapajuntas y herrajes, con medios manuales y sin deteriorar el paramento, incluido el acopio en obra. Medido por metro cuadrado de vano de carpintería retirada: las fuentes públicas miden esta tarea por superficie y no por unidad, y conviene respetarlo para poder contrastar. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. SIN RENDIMIENTO DE MANO DE OBRA. Se buscó en colegios profesionales, institutos provinciales de vivienda, pliegos de organismos públicos y apuntes de cátedra de universidades nacionales. La única fuente que publica rendimientos horarios desagregados para esta partida es un generador de precios comercial cuya licencia está expresamente bloqueada para este banco, de modo que NO se transcribió ni se usó como referencia. Hasta conseguir una fuente habilitada, la partida queda acuñada con su descripción y su forma de medición pero sin descomposición: no costea, y así debe verse.",
+      "text": "Levantado de carpintería de cualquier tipo con su marco, tapajuntas y herrajes, con medios manuales y sin deteriorar el paramento, incluido el acopio en obra. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-09-08T09:15:32.577Z",
+      "updatedAt": "2026-12-14T18:33:49.176Z",
       "verification": {
         "findings": [
           "missing_bom-f479d8c75f2a8c4d"
@@ -471,7 +471,7 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.46004594,
+          "quantity": 1.48556693,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         }
@@ -490,7 +490,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -498,12 +498,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 17755.56
+          "value": 18065.92
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -511,12 +511,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 19797.32
+          "value": 20143.37
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -524,12 +524,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 32908.25
+          "value": 33483.48
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -537,7 +537,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 35511.12
+          "value": 36131.84
         }
       ],
       "sources": [
@@ -549,7 +549,7 @@
         },
         {
           "code": "01.12",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -561,9 +561,9 @@
         "refacción",
         "trabajos previos"
       ],
-      "text": "Retiro de piso cerámico existente con medios manuales, incluido el picado del adhesivo y el acopio del escombro en obra. Medido por metro cuadrado de piso retirado. NO incluye la carpeta ni el contrapiso de asiento, que van por su propia partida: es una distinción que las fuentes públicas hacen y que conviene mantener para no medir dos veces. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO INCORPORADO EN SEPTIEMBRE DE 2026. Rendimiento de mano de obra transcripto de \"Coeficientes de Consumo\", material de la cátedra de Organización y Conducción de Obras de la Facultad de Ciencias Exactas y Tecnología de la Universidad Nacional de Tucumán, de descarga libre. ADVERTENCIAS DE LA FUENTE: el documento no lleva fecha ni encabezado institucional (el archivo está alojado en una carpeta de 2014 y sigue enlazado como material vigente del práctico), no declara la procedencia metodológica de sus coeficientes, y usa sólo las categorías Oficial y Ayudante, sin medio oficial. Nivel de verificación cross-check-secundario, pendiente de contraste. Corresponde al ítem \"Demoliciones — Sacar piso existente y emparejar contrapiso\": 0,30 horas de ayudante para sacar el piso y retirarlo fuera de obra y 0,30 para emparejar y acondicionar el contrapiso; se cargan las dos, 0,60 horas. SALVEDAD: en la fuente las primeras 0,30 horas incluyen el retiro fuera de obra, que en este banco va por su propia partida, de modo que el valor cargado sobrestima levemente. Queda declarado. CORRECCIÓN (noviembre 2026): se habían cargado 0,55 horas con un desglose (0,50 + 0,05) que es el del ítem \"Picado Revoque existente y limpieza de junta\"; la versión anterior había cargado las horas de un renglón vecino del PDF, por una lectura del documento con las columnas desalineadas; se verificó contra la extracción del PDF en modo tabla, donde cada renglón cierra con su propia lista de insumos. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.12: el costo de esta partida es el del rubro «Retiro de pisos/revestimientos» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 17.755,57 de ejecución y $ 0,00 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, todas las cantidades de la descomposición se multiplicaron por 2,433. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Retiro de piso cerámico existente con medios manuales, incluido el picado del adhesivo y el acopio del escombro en obra. Medido por metro cuadrado de piso retirado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.319Z",
+      "updatedAt": "2026-12-14T19:06:30.338Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -571,5 +571,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

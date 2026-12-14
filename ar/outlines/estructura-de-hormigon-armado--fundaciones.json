@@ -2,11 +2,11 @@
   "key": "estructura-de-hormigon-armado--fundaciones",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-base-de-hormigon-armado",
       "m": 7,
-      "p": 690091.95,
+      "p": 690115.47,
       "s": "Base de hormigón armado",
       "u": "m3"
     },
@@ -20,15 +20,15 @@
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-viga-de-fundacion-de-hormigon-armado",
       "m": 9,
-      "p": 1018851.41,
+      "p": 1018898.45,
       "s": "Viga de fundación de hormigón armado",
       "u": "m3"
     }
   ],
   "title": "Estructura de hormigón armado > Fundaciones",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

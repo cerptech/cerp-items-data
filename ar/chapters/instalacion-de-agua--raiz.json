@@ -10,13 +10,13 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.99434933,
+          "quantity": 2.02833227,
           "ref": "mo-ar-oficial-especializado-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.99434933,
+          "quantity": 2.02833227,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
@@ -58,7 +58,7 @@
         },
         {
           "factor": 1,
-          "quantity": 0.49858733,
+          "quantity": 0.50708307,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -75,8 +75,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -84,12 +84,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 420670.24
+          "value": 421660.8
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -97,12 +97,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 427125.27
+          "value": 428225.82
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -110,12 +110,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 459208.81
+          "value": 460856.05
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -123,7 +123,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 478258.83
+          "value": 480230.68
         }
       ],
       "sources": [
@@ -135,7 +135,7 @@
         },
         {
           "code": "17.22",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -145,9 +145,9 @@
       "tags": [
         "instalación de agua"
       ],
-      "text": "Tanque de reserva domiciliario-cap. 1100 lts, tanque tricapa 1,44 m altura, 1,10 m diametro. se considera que el…. Análisis de precio unitario. Medida por u. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 17.22: el costo de esta partida es el del rubro «Tanque de agua polietileno tricapa 1100ls» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 58.132,77 de ejecución y $ 362.537,47 de materiales por u, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,997 y las de materiales por 1,219. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Tanque de reserva domiciliario-cap. 1100 lts, tanque tricapa 1,44 m altura, 1,10 m diametro. se considera que el…. Medida por u.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:37:28.325Z",
+      "updatedAt": "2026-12-14T19:06:30.461Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -155,5 +155,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

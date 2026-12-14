@@ -2,52 +2,52 @@
   "key": "albanileria--mamposteria",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-de-bloque-de-hormigon-19x19x39",
       "m": 4,
-      "p": 68296.49,
+      "p": 69070.83,
       "s": "Mampostería de bloque de hormigón 19x19x39",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-de-elevacion-de-ladrillo-hueco-ceramico-18x18x33",
       "m": 6,
-      "p": 66764.53,
+      "p": 67507.21,
       "s": "Mampostería de elevación de ladrillo hueco cerámico 18x18x33",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-de-elevacion-de-ladrillo-hueco-ceramico-8x18x33",
       "m": 7,
-      "p": 47074.57,
+      "p": 47699.7,
       "s": "Mampostería de elevación de ladrillo hueco cerámico 8x18x33",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-de-ladrillo-comun-de-soga-espesor-12-cm",
       "m": 4,
-      "p": 42509.42,
+      "p": 42940.29,
       "s": "Mampostería de ladrillo común de soga, espesor 12 cm",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-de-ladrillo-hueco-12x18x33-espesor-12-cm",
       "m": 6,
-      "p": 56424.93,
+      "p": 57103.75,
       "s": "Mampostería de ladrillo hueco 12x18x33, espesor 12 cm",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-mamposteria-portante-de-ladrillo-ceramico-portante-18x19x33",
       "m": 4,
@@ -57,5 +57,5 @@
     }
   ],
   "title": "Albañilería > Mampostería",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

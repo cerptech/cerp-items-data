@@ -11,11 +11,11 @@
       "u": "m"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cenefa-de-madera",
       "m": 5,
-      "p": 13011.2,
+      "p": 13087.99,
       "s": "Cenefa de madera",
       "u": "m"
     },
@@ -29,7 +29,7 @@
       "u": "m"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cubierta-de-chapas-galvanizadas-onduladas-sobre-estructura-d",
       "m": 14,
@@ -38,7 +38,7 @@
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cubierta-de-chapas-galvanizadas-trapezoidales-sobre-estructu",
       "m": 14,
@@ -47,15 +47,15 @@
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cubierta-de-tejas-coloniales-espanolas-estructura-de-madera",
       "m": 13,
-      "p": 158854.62,
+      "p": 159235.68,
       "s": "Cubierta de tejas coloniales-españolas, estructura de madera sin cepillar",
       "u": "m2"
     }
   ],
   "title": "Cubiertas",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

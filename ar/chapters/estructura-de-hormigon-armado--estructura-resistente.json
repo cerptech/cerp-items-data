@@ -10,61 +10,61 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 17.05599024,
+          "quantity": 16.79505687,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 19.80063235,
+          "quantity": 19.4977097,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.01973923,
+          "quantity": 6.3,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66885991,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 142.37161037,
+          "quantity": 149,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91102833,
+          "quantity": 2,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.73277051,
+          "quantity": 2.86,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38220567,
+          "quantity": 0.4,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         }
@@ -82,8 +82,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -91,12 +91,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1021537.33
+          "value": 1039174.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -104,12 +104,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1076173.69
+          "value": 1092974.84
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -117,12 +117,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1393447.29
+          "value": 1405394.59
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -130,7 +130,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1506163.62
+          "value": 1516386.5
         }
       ],
       "sources": [
@@ -142,7 +142,7 @@
         },
         {
           "code": "03.01",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -155,9 +155,9 @@
         "hºaº",
         "pilar"
       ],
-      "text": "Columna resistente de hormigón armado, de sección rectangular o cuadrada, incluidos preparación del hormigón en obra, armadura elaborada y colocada, encofrado de madera con tablas y tirantes, colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.4 «Hormigón armado para columnas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 17,4 h de oficial y 20,2 h de ayudante por m³, con 315 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 149 kg de hierro promedio, 0,6 kg de alambre negro n.º 14, 2 kg de clavos de 2 1/2\", 2,86 m² de tabla de pino y 0,4 m de tirante de pino de 3\"x3\". Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias declaradas: el cemento se pasa a bolsas de 50 kg (315 kg / 50 = 6,3 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo declara; el alambre negro n.º 14 de la fuente se carga con el alambre recocido n.º 16 para atado de armaduras del banco, el mismo insumo en otro calibre, con los mismos kilogramos; los clavos de 2 1/2\" se cargan con los clavos de punta París de 2\" del banco, la medida más cercana que tiene, por kilogramo; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3\"x3\" (9 pulgadas² de sección), que el banco no tiene, se carga con el tirante de 2\"x4\" (8 pulgadas², un 11 % menos de sección), por metro y con la misma cantidad. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. CORRECCIÓN (noviembre 2026): las horas anteriores, 2,86 h de oficial y ninguna de ayudante, no son las del ítem citado: 2,86 coincide con los m² de tabla de pino del mismo ítem, y el «rendimiento de ayudante de 0,40 h/m³» que el texto anterior descartaba por inconsistente coincide con los metros de tirante. El ítem asigna 17,4 h de oficial y 20,2 h de ayudante por m³. Tampoco lo eran los materiales: la partida cargaba 1,03 m³ de hormigón elaborado H-21 de planta y 0,8 kg de alambre, sin hierro ni madera; ahora lleva la dosificación, los 149 kg de hierro, los 0,6 kg de alambre y la madera y los clavos del ítem 3.4. El encofrado pasa de fenólico, que la fuente no lista, a tabla de pino y tirante, como en la fuente. La cita se actualiza de la edición julio 2025 a la de octubre 2026. DIFERENCIA CON LA PARTIDA «Hormigón armado para columnas elaborado en obra»: aquella transcribe la FACET (24 h de oficial, 23 h de ayudante y 100 kg de hierro por m³) y excluye el encofrado, que va por su propia partida; esta, el CAS, con el encofrado incluido. No sumar las dos ni sumar a esta la partida de encofrado. INCLUYE: mano de obra de oficial y ayudante, que previsiblemente incluye el armado y desarme del encofrado; cemento, arena mediana y ripio para el hormigón preparado en obra; acero en barras y alambre de atado; tabla de pino, tirante y clavos del encofrado. NO INCLUYE: placa fenólica, desencofrante, separadores ni equipos (hormigonera, vibrador), que la fuente no lista; hormigón elaborado de planta. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.01: el costo de esta partida es el del rubro «Columnas H°A° - H21/90kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 484.662,95 de ejecución y $ 536.874,38 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,98 y las de materiales por 0,956. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Columna resistente de hormigón armado, de sección rectangular o cuadrada, incluidos preparación del hormigón en obra, armadura elaborada y colocada, encofrado de madera con tablas y tirantes, colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. No sumar las dos ni sumar a esta la partida de encofrado. INCLUYE: mano de obra de oficial y ayudante, que previsiblemente incluye el armado y desarme del encofrado; cemento, arena mediana y ripio para el hormigón preparado en obra; acero en barras y alambre de atado; tabla de pino, tirante y clavos del encofrado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.280Z",
+      "updatedAt": "2026-12-14T19:06:29.936Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -168,61 +168,61 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 21.43934188,
+          "quantity": 18.01661465,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 14.37697044,
+          "quantity": 12.08172982,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 5.11524163,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.49502338,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.57752728,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 110.55522232,
+          "quantity": 134,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.33001559,
+          "quantity": 0.4,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.82503897,
+          "quantity": 1,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.47511692,
+          "quantity": 3,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.06259743,
+          "quantity": 2.5,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         }
@@ -240,8 +240,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -249,12 +249,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 916269.5
+          "value": 931680.78
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -262,12 +262,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 970246.56
+          "value": 977040.56
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -275,12 +275,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1274659.6
+          "value": 1232854.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -288,7 +288,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1397603.03
+          "value": 1336170.84
         }
       ],
       "sources": [
@@ -300,7 +300,7 @@
         },
         {
           "code": "03.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -312,9 +312,9 @@
         "hormigón armado",
         "hºaº"
       ],
-      "text": "Encadenado horizontal de hormigón armado sobre mampostería, incluidos preparación del hormigón en obra, armadura elaborada y colocada, encofrado de madera, colado y curado. Medido por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.5 «Hormigón armado para encadenados horizontales y verticales» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 25,5 h de oficial y 17,1 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 134 kg de hierro promedio, 0,4 kg de alambre negro n.º 14, 1 kg de clavos de 2 1/2\", 3 m² de tabla de pino y 2,5 m de tirante de pino de 3\"x3\". Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. El ítem cubre encadenados horizontales y verticales; esta partida es la horizontal. Equivalencias declaradas: el cemento se pasa a bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo declara; el alambre negro n.º 14 de la fuente se carga con el alambre recocido n.º 16 para atado de armaduras del banco, el mismo insumo en otro calibre, con los mismos kilogramos; los clavos de 2 1/2\" se cargan con los clavos de punta París de 2\" del banco, la medida más cercana que tiene, por kilogramo; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3\"x3\" (9 pulgadas² de sección), que el banco no tiene, se carga con el tirante de 2\"x4\" (8 pulgadas², un 11 % menos de sección), por metro y con la misma cantidad. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. CORRECCIÓN (noviembre 2026): las horas anteriores, 2,5 h de oficial y 3 h de ayudante por m³, no son las del ítem citado: coinciden con los metros de tirante (2,5 m) y los m² de tabla (3 m²) del mismo ítem. El ítem asigna 25,5 h de oficial y 17,1 h de ayudante por m³. Tampoco lo eran los materiales: la partida cargaba 1,03 m³ de hormigón elaborado H-21 de planta y 0,8 kg de alambre, sin hierro ni madera; ahora lleva la dosificación, los 134 kg de hierro, los 0,4 kg de alambre y la madera y los clavos del ítem 3.5. La cita se actualiza de la edición julio 2025 a la de octubre 2026. DIFERENCIA CON LA PARTIDA «Hormigón armado para encadenados elaborado en obra»: aquella transcribe la FACET (17 h de oficial, 14 h de ayudante y 80 kg de hierro por m³) y excluye el encofrado, que va por su propia partida; esta, el CAS, con el encofrado incluido. No sumar a esta la partida de encofrado. INCLUYE: mano de obra de oficial y ayudante, que previsiblemente incluye el armado y desarme del encofrado; cemento, arena mediana y ripio para el hormigón preparado en obra; acero en barras y alambre de atado; tabla de pino, tirante y clavos del encofrado. NO INCLUYE: desencofrante, separadores ni equipos (hormigonera, vibrador), que la fuente no lista; hormigón elaborado de planta. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.02: el costo de esta partida es el del rubro «Encadenado H°A° - H21/65kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 481.379,62 de ejecución y $ 434.889,89 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,841 y las de materiales por 0,825. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Encadenado horizontal de hormigón armado sobre mampostería, incluidos preparación del hormigón en obra, armadura elaborada y colocada, encofrado de madera, colado y curado. Medido por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. No sumar a esta la partida de encofrado. INCLUYE: mano de obra de oficial y ayudante, que previsiblemente incluye el armado y desarme del encofrado; cemento, arena mediana y ripio para el hormigón preparado en obra; acero en barras y alambre de atado; tabla de pino, tirante y clavos del encofrado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.289Z",
+      "updatedAt": "2026-12-14T19:06:30.030Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -325,61 +325,61 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 18.51814327,
+          "quantity": 21.07458466,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 17.46270505,
+          "quantity": 19.87344253,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.99195533,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.67664084,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.78941431,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 90.2187785,
+          "quantity": 80,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.67664084,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.12773473,
+          "quantity": 1,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 3.86813013,
+          "quantity": 3.43,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91714904,
+          "quantity": 1.7,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         }
@@ -397,8 +397,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -406,12 +406,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 926661.3
+          "value": 941670.83
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -419,12 +419,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 980338.31
+          "value": 1002757.99
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -432,12 +432,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1288573.86
+          "value": 1353545.66
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -445,7 +445,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1403759
+          "value": 1484632.18
         }
       ],
       "sources": [
@@ -457,7 +457,7 @@
         },
         {
           "code": "03.06",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -470,9 +470,9 @@
         "hormigón armado",
         "hºaº"
       ],
-      "text": "Losa maciza de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado y apuntalamiento de tablas y tirantes de madera, incluidos colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. En Argentina se dice \"losa\": el término español \"forjado\" no se usa. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.7 «Hormigón armado para losa maciza» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 19,3 h de oficial y 18,2 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 80 kg de hierro promedio, 0,6 kg de alambre negro N.º 14, 1 kg de clavos de punta París de 2 1/2 pulgadas, 3,43 m² de tabla de pino nacional de primera y 1,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente, como las demás partidas de hormigón armado que usan el mismo análisis. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis por m³ de losa maciza, sin declarar el espesor de referencia, de modo que sus horas y consumos se aplican sin escalar. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. DIFERENCIA CON LA PARTIDA «Hormigón armado para losas macizas elaborado en obra»: aquella transcribe la FACET y excluye el encofrado, que va por su propia partida; esta transcribe el CAS, con el encofrado incluido. No sumar las dos ni sumar a esta una partida de encofrado. CORRECCIÓN (noviembre 2026): la partida citaba este análisis en su edición julio 2025 sin indicar el ítem y cargaba 3,43 h de oficial, 1,70 h de ayudante, 1,03 m³ de hormigón elaborado H-21 puesto en obra y 1 kg de alambre, sin hierro ni madera, aunque su descripción incluía armadura y encofrado. Esas horas no coinciden con las del ítem 3.7 de la edición octubre 2026 (19,3 h de oficial y 18,2 h de ayudante); coinciden, en cambio, con los 3,43 m² de tabla y los 1,70 m de tirante del mismo ítem. Se cargan las horas del ítem; el hormigón preparado en obra con su dosificación en lugar del hormigón elaborado H-21; los 80 kg de hierro; 0,6 kg de alambre en lugar de 1 kg, y la madera y los clavos del encofrado. El encofrado, que la descripción anterior daba de fenólico, pasa a tabla y tirante de pino, como en la fuente. La cita se actualiza a la edición octubre 2026. INCLUYE: 19,3 h de oficial y 18,2 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 80 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 3,43 m² de tabla de madera de 1 pulgada, 1,7 m de tirante de 2x4 pulgadas y 1 kg de clavos de punta París de 2 pulgadas para el encofrado y apuntalamiento. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, bombeo, aditivos, desencofrante, separadores, ensayos ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.06: el costo de esta partida es el del rubro «Losa HºAº macizas H21/60kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 477.137,52 de ejecución y $ 449.523,77 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,959 y las de materiales por 1,128. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Losa maciza de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado y apuntalamiento de tablas y tirantes de madera, incluidos colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. No sumar las dos ni sumar a esta una partida de encofrado. INCLUYE: 21,07 h de oficial y 19,87 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 80 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 3,43 m² de tabla de madera de 1 pulgada, 1,7 m de tirante de 2x4 pulgadas y 1 kg de clavos de punta París de 2 pulgadas para el encofrado y apuntalamiento.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.309Z",
+      "updatedAt": "2026-12-14T19:06:30.224Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -483,61 +483,61 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 30.83260661,
+          "quantity": 32.6140887,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 17.5640855,
+          "quantity": 18.5789236,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.34472703,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.61400584,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 179.08503715,
+          "quantity": 175,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.85960818,
+          "quantity": 0.84,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.5350146,
+          "quantity": 1.5,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.29804089,
+          "quantity": 4.2,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         }
@@ -555,8 +555,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -564,12 +564,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1306410.47
+          "value": 1329430.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -577,12 +577,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1379684.87
+          "value": 1406939.1
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -590,12 +590,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1789526.79
+          "value": 1840461.33
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -603,7 +603,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1960788.01
+          "value": 2021617.89
         }
       ],
       "sources": [
@@ -615,7 +615,7 @@
         },
         {
           "code": "03.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -627,9 +627,9 @@
         "hormigón armado",
         "hºaº"
       ],
-      "text": "Viga resistente de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado y apuntalamiento de tablas y tirantes de madera, incluidos colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.6 «Hormigón armado para vigas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 32,3 h de oficial y 18,4 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 175 kg de hierro promedio, 0,84 kg de alambre negro N.º 14, 1,5 kg de clavos de punta París de 2 1/2 pulgadas, 4,2 m² de tabla de pino nacional de primera y 0,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente, como las demás partidas de hormigón armado que usan el mismo análisis. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de vigas resistentes, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. DIFERENCIA CON LA PARTIDA «Hormigón armado para vigas elaborado en obra»: aquella transcribe la FACET y excluye el encofrado, que va por su propia partida; esta transcribe el CAS, con el encofrado incluido. No sumar las dos ni sumar a esta una partida de encofrado. CORRECCIÓN (noviembre 2026): la partida citaba este análisis en su edición julio 2025 y cargaba 4,20 h de oficial, ninguna hora de ayudante, 1,03 m³ de hormigón elaborado H-21 puesto en obra y 0,8 kg de alambre, sin hierro ni madera, aunque su descripción incluía armadura y encofrado; el texto anterior descartaba por inconsistente un rendimiento de ayudante de 0,70 h/m³. En la edición octubre 2026 el ítem 3.6 asigna 32,3 h de oficial y 18,4 h de ayudante; 4,20 coincide con los m² de tabla y 0,70 con los metros de tirante del mismo ítem. Se cargan las dos horas del ítem; el hormigón preparado en obra con su dosificación en lugar del hormigón elaborado H-21; los 175 kg de hierro; 0,84 kg de alambre en lugar de 0,8 kg, y la madera y los clavos del encofrado. El encofrado, que la descripción anterior daba de fenólico, pasa a tabla y tirante de pino, como en la fuente. La cita se actualiza a la edición octubre 2026. INCLUYE: 32,3 h de oficial y 18,4 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 175 kg de acero de construcción en barras y 0,84 kg de alambre de atado; 4,2 m² de tabla de madera de 1 pulgada, 0,7 m de tirante de 2x4 pulgadas y 1,5 kg de clavos de punta París de 2 pulgadas para el encofrado y apuntalamiento. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, bombeo, aditivos, desencofrante, separadores, ensayos ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.09: el costo de esta partida es el del rubro «Vigas H°A° - H21/120kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 654.443,83 de ejecución y $ 651.966,63 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,955 y las de materiales por 1,023. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Viga resistente de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado y apuntalamiento de tablas y tirantes de madera, incluidos colado, vibrado, curado y desencofrado. Medida por volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. No sumar las dos ni sumar a esta una partida de encofrado. INCLUYE: 32,61 h de oficial y 18,58 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 175 kg de acero de construcción en barras y 0,84 kg de alambre de atado; 4,2 m² de tabla de madera de 1 pulgada, 0,7 m de tirante de 2x4 pulgadas y 1,5 kg de clavos de punta París de 2 pulgadas para el encofrado y apuntalamiento.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.326Z",
+      "updatedAt": "2026-12-14T19:06:30.479Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -637,5 +637,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

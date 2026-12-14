@@ -64,7 +64,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -77,7 +77,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -90,7 +90,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -103,7 +103,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -126,9 +126,9 @@
       "tags": [
         "instalación de gas"
       ],
-      "text": "Cañeria de distribucion 1/2\", caños epoxi o termofusión. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Cañeria de distribucion 1/2\", caños epoxi o termofusión. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-06T14:19:14.878Z",
+      "updatedAt": "2026-12-14T18:34:02.407Z",
       "verification": {
         "findings": [
           "duplicate_candidate-53177b81513ff5f9",
@@ -196,7 +196,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -209,7 +209,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -222,7 +222,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -235,7 +235,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -258,9 +258,9 @@
       "tags": [
         "instalación de gas"
       ],
-      "text": "Cañeria de distribucion 1\", caños epoxi o termofusión. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Cañeria de distribucion 1\", caños epoxi o termofusión. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-06T14:19:14.881Z",
+      "updatedAt": "2026-12-14T18:34:02.412Z",
       "verification": {
         "findings": [
           "duplicate_candidate-0c139874ce7da81e"
@@ -327,7 +327,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -340,7 +340,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -353,7 +353,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -366,7 +366,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -389,9 +389,9 @@
       "tags": [
         "instalación de gas"
       ],
-      "text": "Cañeria de distribucion 3/4\", caños epoxi o termofusión. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Cañeria de distribucion 3/4\", caños epoxi o termofusión. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-06T14:19:14.885Z",
+      "updatedAt": "2026-12-14T18:34:02.415Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -399,5 +399,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

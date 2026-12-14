@@ -2,24 +2,24 @@
   "key": "cielorrasos--aplicados",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cielorraso-aplicado-bajo-losa",
       "m": 5,
-      "p": 32110.25,
+      "p": 32635.57,
       "s": "Cielorraso aplicado bajo losa",
       "u": "m2"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-cielorraso-aplicado-de-yeso-bajo-losa",
       "m": 5,
-      "p": 29938.36,
+      "p": 30442.93,
       "s": "Cielorraso aplicado de yeso bajo losa",
       "u": "m2"
     }
   ],
   "title": "Cielorrasos > Aplicados",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

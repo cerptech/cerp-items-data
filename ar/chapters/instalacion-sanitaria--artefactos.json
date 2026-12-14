@@ -41,7 +41,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -54,7 +54,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -67,7 +67,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -80,7 +80,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -111,9 +111,9 @@
         "artefacto",
         "loza"
       ],
-      "text": "Provisión y colocación de inodoro corto de loza con depósito de mochila, incluidos conexión de agua y desagüe, amure, sellado y prueba de funcionamiento. Medida por unidad colocada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: adaptado de la partida «Inodoro tanque bajo, porcelana vitrificada blanco» (08FSI00001) de la Base de Costes de la Construcción de Andalucía (BCCA, edición 2024-01, datos abiertos de la Junta de Andalucía); es práctica española, a contrastar. Esa partida asigna por unidad 1,20 h de oficial de primera fontanero más 0,085 h de cuadrilla de albañilería, que la propia fuente desglosa en 0,085 h de oficial de primera y 0,085 h de peón especial, con 1,02 inodoro con tanque bajo (el 2 % es reposición por rotura), asiento y tapa, juego de tornillos de fijación, llave de paso de escuadra de 1/2\", material complementario y pequeño material. Ninguna fuente argentina de descarga libre (ni el Análisis de Precios del Colegio de Arquitectos de Salta, que computa los artefactos de toda la vivienda como un global, ni los \"Coeficientes de Consumo\" de la FACET) publica esta tarea por unidad con horas por categoría. Se reasignó a las categorías del CCT 76/75: 1,285 h de oficial (1,20 + 0,085) y 0,085 h de ayudante. El inodoro con tanque bajo de la fuente se reemplazó por la hoja del banco «Inodoro de loza con depósito de mochila», que es la pieza argentina equivalente, con la misma cantidad de la fuente. CORRECCIÓN (noviembre 2026): la partida tenía 1,20 h de oficial y 0,085 h de ayudante, porque contaba la cuadrilla de albañilería de la fuente solo como ayudante; la fuente la forma con 0,085 h de oficial y 0,085 h de peón, así que el oficial pasa a 1,285 h. El inodoro pasa de 1 a 1,02 unidades, que es lo que da la fuente. El texto anterior decía que el inodoro se proveía con asiento: el precio del inodoro del banco no incluye la tapa y el banco no tiene hoja de asiento, así que ahora figura en «NO INCLUYE». INCLUYE: 1,285 h de oficial y 0,085 h de ayudante para colocación, conexión, sellado y ayudas de albañilería, y 1,02 inodoro de loza con depósito de mochila. NO INCLUYE: los insumos de la fuente que el banco no tiene como hoja: asiento y tapa (1 u), juego de tornillos de fijación (1 u), llave de paso de escuadra de 1/2\" (1 u), material complementario o piezas especiales (1,5 u) y pequeño material (1 u), que la fuente valora sin desglose. Tampoco la cañería de agua ni de desagüe hasta el artefacto, que se computan en sus propias partidas. Las horas son de práctica española y no tienen todavía contraste con una fuente argentina: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Rendimientos adaptados de BCCA wi-inodoro-tanque-bajo-porcelana-vitrificada-blanco: horas y consumos adaptados como se detalla en la descripción; es práctica española, a contrastar con experiencia local",
+      "text": "Provisión y colocación de inodoro corto de loza con depósito de mochila, incluidos conexión de agua y desagüe, amure, sellado y prueba de funcionamiento. Medida por unidad colocada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 1,285 h de oficial y 0,085 h de ayudante para colocación, conexión, sellado y ayudas de albañilería, y 1,02 inodoro de loza con depósito de mochila. Tampoco la cañería de agua ni de desagüe hasta el artefacto, que se computan en sus propias partidas.",
       "unit": "u",
-      "updatedAt": "2026-11-18T11:16:50.177Z",
+      "updatedAt": "2026-12-14T18:34:02.498Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -124,25 +124,25 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 5.7529802,
+          "quantity": 5.85100919,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.41266103,
+          "quantity": 0.41969265,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.79032356,
+          "quantity": 1.79032358,
           "ref": "mt-ar-lavatorio-de-loza-con-pie",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.75521918,
+          "quantity": 1.7552192,
           "ref": "mt-ar-griferia-de-lavatorio-monocomando",
           "role": "material"
         }
@@ -160,8 +160,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -169,12 +169,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 491017.18
+          "value": 492504.33
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -182,12 +182,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 500683.39
+          "value": 502335.25
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -195,12 +195,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 551431.42
+          "value": 553948
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -208,7 +208,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 578279.86
+          "value": 581253.93
         }
       ],
       "sources": [
@@ -226,7 +226,7 @@
         },
         {
           "code": "17.05",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -238,9 +238,9 @@
         "grifería",
         "artefacto"
       ],
-      "text": "Provisión y colocación de lavatorio de loza con pie y grifería monocomando, incluidos conexión de agua fría y caliente, desagüe, amure, sellado y prueba de funcionamiento. Medida por unidad colocada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: adaptado de dos partidas de la Base de Costes de la Construcción de Andalucía (BCCA, edición 2024-01, datos abiertos de la Junta de Andalucía); es práctica española, a contrastar. «Lavabo pedestal porc. vitrif. 0,60x0,50 m blanco» (08FSL00002) asigna 0,60 h de oficial de primera fontanero más 0,085 h de cuadrilla de albañilería, que la propia fuente desglosa en 0,085 h de oficial de primera y 0,085 h de peón especial, con 1,02 lavabo y 1,02 pedestal (el 2 % es reposición por rotura), juego de escuadras, material complementario y pequeño material. «Equipo grifería lavabo monomando primera calidad» (08FGL00009) asigna 0,50 h de oficial de primera fontanero, con la grifería, un juego de ramalillos, dos llaves de paso de escuadra, material complementario y pequeño material. DECISIÓN DE CURACIÓN: se suman las dos porque esta partida incluye artefacto y grifería. Ninguna fuente argentina de descarga libre (ni el Análisis de Precios del Colegio de Arquitectos de Salta, que computa artefactos y grifería de toda la vivienda como globales, ni los \"Coeficientes de Consumo\" de la FACET) publica esta tarea por unidad con horas por categoría. Se reasignó a las categorías del CCT 76/75: 1,185 h de oficial (0,60 + 0,50 + 0,085) y 0,085 h de ayudante. El lavabo y el pedestal de la fuente son una sola hoja del banco, «Lavatorio de loza con pie», con la cantidad de la fuente (1,02); la grifería de la fuente es la hoja «Grifería de lavatorio monocomando». CORRECCIÓN (noviembre 2026): la partida tenía 1,10 h de oficial y 0,085 h de ayudante, porque contaba la cuadrilla de albañilería del lavabo solo como ayudante; la fuente la forma con 0,085 h de oficial y 0,085 h de peón, así que el oficial pasa a 1,185 h. El lavatorio pasa de 1 a 1,02 unidades, que es lo que da la fuente. INCLUYE: 1,185 h de oficial y 0,085 h de ayudante para colocación, conexión, sellado y ayudas de albañilería, 1,02 lavatorio de loza con pie y 1 grifería de lavatorio monocomando. NO INCLUYE: los insumos de la fuente que el banco no tiene como hoja: juego de escuadras de acero inoxidable (1 u), juego de ramalillos o flexibles de conexión (1 u), llaves de paso de escuadra de 1/2\" (2 u), material complementario o piezas especiales (2,2 u) y pequeño material (2 u), que la fuente valora sin desglose. Tampoco la cañería de agua ni de desagüe hasta el artefacto, que se computan en sus propias partidas. Las horas son de práctica española y no tienen todavía contraste con una fuente argentina: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Rendimientos adaptados de BCCA wi-lavabo-pedestal-porc-vitrif-0-60x0-50-m-blanco: horas y consumos adaptados como se detalla en la descripción (además de wi-equipo-griferia-lavabo-monomando-primera-calidad); es práctica española, a contrastar con experiencia local Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 17.05: el costo de esta partida es el del rubro «Lavatorio loza blanca c/ grifería» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 87.275,04 de ejecución y $ 403.742,15 de materiales por u, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 4,855 y las de materiales por 1,755. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Provisión y colocación de lavatorio de loza con pie y grifería monocomando, incluidos conexión de agua fría y caliente, desagüe, amure, sellado y prueba de funcionamiento. Medida por unidad colocada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 1,185 h de oficial y 0,085 h de ayudante para colocación, conexión, sellado y ayudas de albañilería, 1,02 lavatorio de loza con pie y 1 grifería de lavatorio monocomando. Tampoco la cañería de agua ni de desagüe hasta el artefacto, que se computan en sus propias partidas.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:37:28.277Z",
+      "updatedAt": "2026-12-14T19:06:29.918Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -248,5 +248,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

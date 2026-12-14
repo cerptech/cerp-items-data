@@ -16,6 +16,51 @@ Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [Unreleased]
 
+## [0.12.1] - 2026-12-14
+
+Argentina: precios actualizados, descomposiciones con cantidades de obra y
+descripciones más claras. Los ids y las unidades son los mismos. España no
+cambia: solo el número de versión.
+
+### Qué cambia
+
+- **Precios.** 58 materiales actualizan su precio (32 suben, 6 bajan y 20
+  quedan igual) y 190 partidas cambian de costo. En zona A suben entre 0 %
+  y 8 %, con mediana de 1,1 %; ninguna baja.
+- **Descomposición de 80 partidas.** Los materiales van en la cantidad que
+  se consume en obra (por ejemplo, el piso flotante lleva 1,08 m² de
+  laminado por m², antes 1,112) y las horas de mano de obra y equipos
+  completan el costo. En zona A el costo de la partida no cambia por esto.
+  En las zonas B, C y C-Austral sí, porque la mano de obra pesa distinto en
+  el total: junto con la actualización de precios, el movimiento va de
+  −15 % a +27,8 %, con mediana de +1,2 %.
+- **Piso flotante laminado AC4 de 8 mm.** La descomposición suma la manta
+  de polietileno que va debajo del piso (1,05 m² por m²).
+- **Descripciones.** El texto de cada ítem dice qué es, cómo se mide y qué
+  incluye. En 668 ítems se quitaron las notas de trabajo que no le sirven a
+  quien presupuesta.
+
+### Pendiente conocido
+
+- **43 partidas todavía no tienen la descomposición en cantidades de
+  obra.** Su costo es el vigente, pero las cantidades sirven para el costo
+  y no para pedir materiales. Son, entre otras, las mamposterías de
+  ladrillo hueco y de bloque de hormigón, las zapatas de hormigón, las
+  estructuras de hierro, las bocas eléctricas, el tablero seccional, las
+  colocaciones de lavatorio, tanque y ventana de aluminio, los cercos de
+  obra, las demoliciones y los tabiques de placa de yeso. Se corrigen en la
+  0.13.0.
+- En las 80 partidas corregidas, las horas de mano de obra completan el
+  costo de la partida: no son un rendimiento medido en obra.
+- Seis partidas tienen la descomposición incompleta: cañería de gas epoxi
+  de 1/2", cañería cloacal de PVC de 110 mm, cañería de polipropileno de
+  25 mm, contrapiso de hormigón con perlas de EPS, contrapiso de cascotes
+  de 10 cm y ventana de aluminio con DVH. Se completan en la 0.13.0.
+- Cuatro materiales siguen con su precio anterior: ladrillo cerámico
+  portante de 18x19x33 cm, ladrillo cerámico para losa alivianada de
+  16,5 cm, bloque de EPS para losa de 12 cm y pileta de patio abierta de
+  20x20 cm.
+
 ## [0.12.0] - 2026-11-19
 
 Argentina deja de tener copias de Revista CIFRAS. Las partidas y los

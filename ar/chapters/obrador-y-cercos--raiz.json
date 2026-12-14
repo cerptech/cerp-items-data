@@ -10,43 +10,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.69051519,
+          "quantity": 0.70226166,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.15085864,
+          "quantity": 1.1704361,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 4.77393948,
+          "quantity": 4.83861907,
           "ref": "mt-ar-amortizacion-de-poste-de-madera-3x3-pulgadas-para-cerco-de-o",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 3.18262632,
+          "quantity": 3.22574605,
           "ref": "mt-ar-amortizacion-de-tablero-de-1-22-x-2-44-m-para-cerco-de-obra",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.15913132,
+          "quantity": 0.16128731,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.15913132,
+          "quantity": 0.16128731,
           "ref": "mt-ar-esmalte-sintetico-brillante-en-lata-de-4-litros",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.23017173,
+          "quantity": 0.23408722,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -64,7 +64,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -72,12 +72,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 55937.28
+          "value": 56778.67
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -85,12 +85,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 58637.61
+          "value": 59524.93
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -98,12 +98,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 74618.48
+          "value": 75777.66
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -111,7 +111,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 79804.4
+          "value": 81051.79
         }
       ],
       "sources": [
@@ -123,7 +123,7 @@
         },
         {
           "code": "01.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -133,9 +133,9 @@
       "tags": [
         "obrador y cercos"
       ],
-      "text": "Cerco de obra-madera, altura 1,80 m-postes cada 2,40 m. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.02: el costo de esta partida es el del rubro «Cerco de Obra» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 24.121,79 de ejecución y $ 31.815,49 de materiales por m, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 2,302 y las de materiales por 1,591. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Cerco de obra-madera, altura 1,80 m-postes cada 2,40 m. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-19T12:37:28.273Z",
+      "updatedAt": "2026-12-14T19:06:29.880Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -146,43 +146,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.90096295,
+          "quantity": 0.91628929,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.90096295,
+          "quantity": 0.91628929,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 12.20177977,
+          "quantity": 12.36709313,
           "ref": "mt-ar-amortizacion-de-poste-de-madera-3x3-pulgadas-para-cerco-de-o",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 8.13451985,
+          "quantity": 8.24472875,
           "ref": "mt-ar-amortizacion-de-malla-de-acero-soldada-15x15-cm-para-cerco-d",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.40672599,
+          "quantity": 0.41223644,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.15252225,
+          "quantity": 0.15458867,
           "ref": "mt-ar-antioxido-al-cromato-en-lata-de-4-l",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.25741799,
+          "quantity": 0.26179694,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -200,7 +200,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -208,12 +208,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 55937.29
+          "value": 56778.67
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -221,12 +221,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 58620.64
+          "value": 59507.67
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -234,12 +234,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 74078.34
+          "value": 75228.32
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -247,7 +247,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 79773.98
+          "value": 81020.85
         }
       ],
       "sources": [
@@ -259,7 +259,7 @@
         },
         {
           "code": "01.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -269,9 +269,9 @@
       "tags": [
         "obrador y cercos"
       ],
-      "text": "Cerco de obra-metalico, altura 2,00 m-postes cada 2,50 m. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 01.02: el costo de esta partida es el del rubro «Cerco de Obra» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 24.121,79 de ejecución y $ 31.815,49 de materiales por m, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 2,574 y las de materiales por 4,067. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Cerco de obra-metalico, altura 2,00 m-postes cada 2,50 m. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-19T12:37:28.273Z",
+      "updatedAt": "2026-12-14T19:06:29.882Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -365,8 +365,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -378,8 +378,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -391,8 +391,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -404,8 +404,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -428,9 +428,9 @@
       "tags": [
         "obrador y cercos"
       ],
-      "text": "Cerco olimpico, altura 2,40m-con alambre romboidal. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Cerco olimpico, altura 2,40m-con alambre romboidal. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-19T12:06:22.765Z",
+      "updatedAt": "2026-12-14T19:06:29.883Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -548,8 +548,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -557,12 +557,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 48794.03
+          "value": 48797.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -570,12 +570,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 50733.78
+          "value": 50737.09
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -583,12 +583,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 62323.71
+          "value": 62327.02
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -596,7 +596,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 65907.5
+          "value": 65910.81
         }
       ],
       "sources": [
@@ -611,9 +611,9 @@
       "tags": [
         "obrador y cercos"
       ],
-      "text": "Cerco olimpico con postes de hormigón premoldeados, altura 2,40m-con postes con codo. sin viga encad. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Cerco olimpico con postes de hormigón premoldeados, altura 2,40m-con postes con codo. sin viga encad. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-19T12:06:22.766Z",
+      "updatedAt": "2026-12-14T19:06:29.885Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -621,5 +621,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

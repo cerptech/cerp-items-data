@@ -10,25 +10,25 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.23140542,
+          "quantity": 1.25350351,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.36102704,
+          "quantity": 1.38545124,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 18.1641533,
+          "quantity": 18.21696417,
           "ref": "mt-ar-bloque-de-hormigon-19x19x39-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.03240541,
+          "quantity": 0.03298694,
           "ref": "wi-ar-mortero-de-cemento-1-6-preparado-en-obra",
           "role": "work_item"
         }
@@ -46,8 +46,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -55,12 +55,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 68296.49
+          "value": 69070.83
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -68,12 +68,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 72191.95
+          "value": 73036.2
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -81,12 +81,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 94782.7
+          "value": 96032.35
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -94,7 +94,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 102857.9
+          "value": 104252.46
         }
       ],
       "sources": [
@@ -106,7 +106,7 @@
         },
         {
           "code": "04.05",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -118,9 +118,9 @@
         "bloque",
         "hormigón"
       ],
-      "text": "Muro de bloque de hormigón vibrocomprimido de 19x19x39 cm, tomado con mortero de cemento, con junta de 1,5 cm, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO POR ANALOGÍA, INCORPORADO EN SEPTIEMBRE DE 2026. No existe fuente argentina de descarga libre que publique esta partida con horas por categoría, así que se aplicó el rendimiento de una tarea análoga que sí está cargada en el banco con su fuente declarada: la mampostería de elevación de ladrillo hueco cerámico de 18x18x33, que ya está cargada con rendimiento del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta. Es la analogía más sólida de esta ronda: misma tarea de levantar pared con mampuesto grande asentado con mortero, y piezas de tamaño y peso comparables. El bloque de hormigón rinde 12,5 unidades por metro cuadrado contra 16,7 del ladrillo hueco, así que si algo, el rendimiento aplicado queda del lado conservador. La analogía es una decisión de curación de CERP, no un dato de fuente: queda declarada acá para que se pueda revisar y, llegado el caso, revertir. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 04.05: el costo de esta partida es el del rubro «Bloques de hormigón 20x20x40cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 38.288,04 de ejecución y $ 30.008,46 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,62 y las de materiales por 1,453. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Muro de bloque de hormigón vibrocomprimido de 19x19x39 cm, tomado con mortero de cemento, con junta de 1,5 cm, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.309Z",
+      "updatedAt": "2026-12-14T19:06:30.229Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -131,37 +131,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.38438269,
+          "quantity": 1.40921746,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.53010718,
+          "quantity": 1.55755613,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 26.9394907,
+          "quantity": 25.93148429,
           "ref": "mt-ar-ladrillo-hueco-ceramico-18x18x33-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.07606444,
+          "quantity": 0.0732183,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.26622556,
+          "quantity": 0.25626408,
           "ref": "mt-ar-cal-hidratada-en-bolsa-de-25-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.04278625,
+          "quantity": 0.0411853,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         }
@@ -179,8 +179,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -188,12 +188,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 66764.53
+          "value": 67507.21
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -201,12 +201,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 71091.45
+          "value": 71911.75
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -214,12 +214,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 96151.68
+          "value": 97421.55
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -227,7 +227,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 105163.17
+          "value": 106594.69
         }
       ],
       "sources": [
@@ -239,7 +239,7 @@
         },
         {
           "code": "04.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -251,9 +251,9 @@
         "ladrillo hueco",
         "muro"
       ],
-      "text": "Muro no portante de ladrillo hueco cerámico de 18x18x33 cm, asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 4.3 «Mampostería de ladrillo cerámico hueco de 18x18x32» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,76 h de oficial y 0,84 h de ayudante por m², con 17 ladrillos huecos de 18x18x30, 2,4 kg de cemento portland, 4,2 kg de cal hidratada y 0,027 m³ de arena mediana. Adaptación: cemento 2,4 kg / 50 kg por bolsa = 0,048 bolsa; cal 4,2 kg / 25 kg por bolsa = 0,168 bolsa. El ladrillo de la fuente es de 18x18x30 y el del banco de 18x18x33 (10 % más largo, misma familia); se carga la cantidad de la fuente, como en la partida hermana de 12x18x33. CORRECCIÓN (noviembre 2026): las horas (0,76 h de oficial y 0,84 h de ayudante) y los 17 ladrillos ya eran los del ítem citado y no cambian. Los 0,03 m³ de mortero de cemento 1:6 preparado en obra se reemplazan por los consumos del ítem citado (0,048 bolsa de cemento, 0,168 bolsa de cal hidratada y 0,027 m³ de arena mediana por m²): en la edición octubre 2026 el ítem asienta con mezcla de cemento y cal hidratada y no lleva ese mortero. Se actualiza además la cita de la edición julio 2025 a la de octubre 2026, cuyos valores se usaron. INCLUYE: 0,76 h de oficial y 0,84 h de ayudante por m²; 17 ladrillos huecos cerámicos de 18x18x33 cm, 0,048 bolsa de 50 kg de cemento portland compuesto CPC40, 0,168 bolsa de 25 kg de cal hidratada y 0,027 m³ de arena mediana por m². NO INCLUYE: agua de amasado, andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 04.09: el costo de esta partida es el del rubro «Ladrillos cerámicos huecos 18x18x33cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 38.401,61 de ejecución y $ 28.362,91 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,822 y las de materiales por 1,585. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Muro no portante de ladrillo hueco cerámico de 18x18x33 cm, asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 0,76 h de oficial y 0,84 h de ayudante por m²; 17 ladrillos huecos cerámicos de 18x18x33 cm, 0,048 bolsa de 50 kg de cemento portland compuesto CPC40, 0,168 bolsa de 25 kg de cal hidratada y 0,027 m³ de arena mediana por m². NO INCLUYE: agua de amasado, andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.310Z",
+      "updatedAt": "2026-12-14T19:06:30.235Z",
       "verification": {
         "findings": [
           "duplicate_candidate-e06ce159c0cfe5df"
@@ -266,43 +266,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.56688541,
+          "quantity": 1.59521763,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.89536309,
+          "quantity": 0.91155293,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 19.73059524,
+          "quantity": 19.30686838,
           "ref": "mt-ar-ladrillo-hueco-ceramico-8x18x33-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.05362079,
+          "quantity": 0.05246925,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.09656385,
+          "quantity": 0.09449008,
           "ref": "mt-ar-cal-hidratada-en-bolsa-de-25-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.0150881,
+          "quantity": 0.01476407,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.34818697,
+          "quantity": 0.34070944,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         }
@@ -320,8 +320,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -329,12 +329,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 47074.57
+          "value": 47699.7
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -342,12 +342,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 50802.18
+          "value": 51494.72
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -355,12 +355,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 71654.87
+          "value": 72724.46
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -368,7 +368,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 80363.16
+          "value": 81590.21
         }
       ],
       "sources": [
@@ -380,7 +380,7 @@
         },
         {
           "code": "04.07",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -393,9 +393,9 @@
         "muro",
         "tabique"
       ],
-      "text": "Muro no portante de ladrillo hueco cerámico de 8x18x33 cm, asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 4.1 «Mampostería de ladrillo cerámico hueco de 8x18x30» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,70 h de oficial y 0,40 h de ayudante por m², con 17 ladrillos huecos de 8x18x30, 2,31 kg de cemento portland, 2,08 kg de cal hidratada, 0,013 m³ de arena mediana y 0,3 kg de hierro promedio (la fuente no detalla en qué se usa). Adaptación: cemento 2,31 kg / 50 kg por bolsa = 0,0462 bolsa; cal 2,08 kg / 25 kg por bolsa = 0,0832 bolsa; el hierro se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio. El ladrillo de la fuente es de 8x18x30 y el del banco de 8x18x33 (10 % más largo, misma familia); se carga la cantidad de la fuente, como en la partida hermana de 12x18x33. CORRECCIÓN (noviembre 2026): las horas (0,70 h de oficial y 0,40 h de ayudante) y los 17 ladrillos ya eran los del ítem citado y no cambian. Los 0,014 m³ de mortero de cemento 1:6 preparado en obra se reemplazan por los consumos del ítem citado (0,0462 bolsa de cemento, 0,0832 bolsa de cal hidratada y 0,013 m³ de arena mediana por m²), que en la edición octubre 2026 asienta con mezcla de cemento y cal hidratada y no lleva ese mortero, y se agregan los 0,3 kg de hierro que el ítem lleva y la versión anterior no tenía. Se actualiza además la cita de la edición julio 2025 a la de octubre 2026, cuyos valores se usaron. INCLUYE: 0,70 h de oficial y 0,40 h de ayudante por m²; 17 ladrillos huecos cerámicos de 8x18x33 cm, 0,0462 bolsa de 50 kg de cemento portland compuesto CPC40, 0,0832 bolsa de 25 kg de cal hidratada, 0,013 m³ de arena mediana y 0,3 kg de acero de construcción en barras por m². NO INCLUYE: agua de amasado, andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 04.07: el costo de esta partida es el del rubro «Ladrillos cerámicos huecos 08x18x33cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 33.291,95 de ejecución y $ 13.782,61 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 2,238 y las de materiales por 1,161. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Muro no portante de ladrillo hueco cerámico de 8x18x33 cm, asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 0,7 h de oficial y 0,4 h de ayudante por m²; 17 ladrillos huecos cerámicos de 8x18x33 cm, 0,0462 bolsa de 50 kg de cemento portland compuesto CPC40, 0,0832 bolsa de 25 kg de cal hidratada, 0,013 m³ de arena mediana y 0,3 kg de acero de construcción en barras por m². NO INCLUYE: agua de amasado, andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.310Z",
+      "updatedAt": "2026-12-14T19:06:30.237Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -406,25 +406,25 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 79.47978644,
+          "quantity": 61,
           "ref": "mt-ar-ladrillo-comun-de-tierra-cocida-25x12x5-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.0234309,
+          "quantity": 0.023,
           "ref": "wi-ar-mortero-de-cemento-1-6-preparado-en-obra",
           "role": "work_item"
         },
         {
           "factor": 1,
-          "quantity": 0.6723649,
+          "quantity": 0.85159232,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.73348898,
+          "quantity": 0.9290098,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         }
@@ -442,8 +442,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -451,12 +451,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 42509.42
+          "value": 42940.29
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -464,12 +464,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 44631.16
+          "value": 45618
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -477,12 +477,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 56932.43
+          "value": 61136.57
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -490,7 +490,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 61334.94
+          "value": 66700.36
         }
       ],
       "sources": [
@@ -508,7 +508,7 @@
         },
         {
           "code": "04.12",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -521,9 +521,9 @@
         "muro",
         "soga"
       ],
-      "text": "Muro de ladrillo común de tierra cocida 25x12x5 cm colocado de soga (espesor de pared 12 cm), tomado con mortero de cemento 1:6, junta de 1,5 cm. Sin revoques. Unidad = metro cuadrado de muro. Rendimiento de mano de obra: fuente, ítem \"Mamposterías — Ladrillos comunes\" de \"Coeficientes de Consumo\", material de la cátedra de Organización y Conducción de Obras de la Facultad de Ciencias Exactas y Tecnología de la Universidad Nacional de Tucumán (FACET-UNT), de descarga libre, que asigna 5,50 h de oficial y 6,00 h de ayudante por metro cúbico de muro. DECISIÓN DE CURACIÓN (noviembre 2026): se pasó a metro cuadrado multiplicando por el espesor de 0,12 m del muro de soga: 0,66 h de oficial y 0,72 h de ayudante por m². Reemplaza a la mano de obra adaptada de la citara de la BCCA (0,66 h de oficial y 0,33 h de peón), que es un muro a cara vista con su propio rendimiento y dejaba al ayudante en la mitad; FACET-UNT publica el muro de ladrillo común argentino, que es el alcance exacto de esta partida. Se descartó el ítem 4.4 del Colegio de Arquitectos de Salta porque es un muro de 0,15 m. ADVERTENCIAS DE LA FUENTE: el documento no lleva fecha ni encabezado institucional (el archivo está alojado en una carpeta de 2014 y sigue enlazado como material vigente del práctico), no declara la procedencia metodológica de sus coeficientes y usa sólo las categorías Oficial y Ayudante, sin medio oficial. Nivel de verificación cross-check-secundario, pendiente de contraste. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Rendimientos adaptados de BCCA wi-citara-ladrillo-macizo-c-v: Sólo el mortero se toma sin cambios de la citara BCCA de ladrillo macizo (0,023 m3 de mortero M5 1:6 por m2), que es el mismo muro de medio pie con otra denominación. Desde noviembre 2026 la mano de obra NO viene de la BCCA (era 0,66 h de oficial 1a + 0,33 h de peón especial): sale de FACET-UNT, como se declara en el texto. El consumo de ladrillos se recalculó por la medida argentina: módulo (25+1,5)x(5+1,5) = 0,017225 m2 -> 58,1 u/m2, más 5 % de roturas = 61 u/m2 (la BCCA computa 70 u/m2 para su ladrillo de 24x11,5x5 con junta de 1 cm) Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 04.12: el costo de esta partida es el del rubro «Ladrillos comunes en elevación» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 21.519,60 de ejecución y $ 20.989,82 de materiales por m2, sin IVA, en zona A (el rubro se mide por m3 y esta partida por m2: su precio se multiplicó por 0,12). Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,019 y las de materiales por 1,303. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Muro de ladrillo común de tierra cocida 25x12x5 cm colocado de soga (espesor de pared 12 cm), tomado con mortero de cemento 1:6, junta de 1,5 cm. Sin revoques. Unidad = metro cuadrado de muro.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.311Z",
+      "updatedAt": "2026-12-14T19:06:30.238Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-07-22T00:58:53.003Z",
@@ -534,37 +534,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.3085382,
+          "quantity": 1.3320997,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.40919499,
+          "quantity": 1.43456892,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 26.74646009,
+          "quantity": 25.39838367,
           "ref": "mt-ar-ladrillo-hueco-ceramico-12x18x33-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.1038392,
+          "quantity": 0.09860549,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.18187593,
+          "quantity": 0.17270901,
           "ref": "mt-ar-cal-hidratada-en-bolsa-de-25-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.0298931,
+          "quantity": 0.02838643,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         }
@@ -582,8 +582,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -591,12 +591,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 56424.93
+          "value": 57103.75
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -604,12 +604,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 60462.94
+          "value": 61214.46
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -617,12 +617,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 83817.23
+          "value": 84989.27
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -630,7 +630,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 92268.89
+          "value": 93593.12
         }
       ],
       "sources": [
@@ -648,7 +648,7 @@
         },
         {
           "code": "04.08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -661,9 +661,9 @@
         "hueco",
         "muro"
       ],
-      "text": "Muro no portante de ladrillo hueco cerámico 12x18x33 colocado de canto (espesor de pared 12 cm), asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medida por metro cuadrado de muro ejecutado, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 4.2 «Mampostería de ladrillo cerámico hueco de 12x18x31» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,65 h de oficial y 0,70 h de ayudante por m², con 17 ladrillos huecos de 12x18x30, 3,3 kg de cemento portland, 2,89 kg de cal hidratada y 0,019 m³ de arena mediana. Adaptación: cemento 3,3 kg / 50 kg por bolsa = 0,066 bolsa; cal 2,89 kg / 25 kg por bolsa = 0,1156 bolsa. El ladrillo de la fuente es de 12x18x30 y el del banco de 12x18x33 (10 % más largo, misma familia); se carga la cantidad de la fuente, como en las partidas hermanas de 8x18x33 y 18x18x33. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,60 h de oficial y 0,32 h de ayudante; 16 ladrillos y 0,015 m³ de mortero de cemento 1:6 por m²), que tenían la mano de obra adaptada de una partida de la Base de Costes de la Construcción de Andalucía (práctica española) y los materiales sin fuente declarada. INCLUYE: 0,65 h de oficial y 0,70 h de ayudante por m²; 17 ladrillos huecos cerámicos de 12x18x33 cm, 0,066 bolsa de 50 kg de cemento portland compuesto CPC40, 0,1156 bolsa de 25 kg de cal hidratada y 0,019 m³ de arena mediana por m². NO INCLUYE: andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 04.08: el costo de esta partida es el del rubro «Ladrillos cerámicos huecos 12x18x33cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 35.846,78 de ejecución y $ 20.578,16 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 2,013 y las de materiales por 1,573. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Muro no portante de ladrillo hueco cerámico 12x18x33 colocado de canto (espesor de pared 12 cm), asentado con mezcla de cemento, cal hidratada y arena mediana, aplomado y nivelado. Sin revoques. Medida por metro cuadrado de muro ejecutado, descontando vanos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 0,65 h de oficial y 0,7 h de ayudante por m²; 17 ladrillos huecos cerámicos de 12x18x33 cm, 0,066 bolsa de 50 kg de cemento portland compuesto CPC40, 0,1156 bolsa de 25 kg de cal hidratada y 0,019 m³ de arena mediana por m². NO INCLUYE: andamios, encadenados, dinteles, capa aisladora, revoques y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.311Z",
+      "updatedAt": "2026-12-14T19:06:30.240Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-07-21T22:07:55.939Z",
@@ -710,8 +710,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -723,8 +723,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -736,8 +736,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -749,8 +749,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -776,9 +776,9 @@
         "muro de carga",
         "retak"
       ],
-      "text": "Muro portante de ladrillo cerámico portante de 18x19x33 cm de tubos verticales, tomado con mortero de cemento reforzado, con junta de 1,5 cm, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. No confundir con el ladrillo hueco no portante de 18x18x33, que difiere en el alto y en la disposición de tabiques internos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra transcripto del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, julio 2025, publicación de descarga libre). El documento no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario, pendiente de contraste.",
+      "text": "Muro portante de ladrillo cerámico portante de 18x19x33 cm de tubos verticales, tomado con mortero de cemento reforzado, con junta de 1,5 cm, aplomado y nivelado. Sin revoques. Medido por metro cuadrado de muro, descontando vanos. No confundir con el ladrillo hueco no portante de 18x18x33, que difiere en el alto y en la disposición de tabiques internos. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.999Z",
+      "updatedAt": "2026-12-14T19:06:30.256Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -786,5 +786,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

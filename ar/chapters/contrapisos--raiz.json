@@ -67,9 +67,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón liviano de arcilla expandida, cemento y arena sobre losa, en general, de 6 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítem 6.5 «Contrapiso Hº simple e=8cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,60 h de oficial y 0,30 h de ayudante por m². El ítem no indica sobre qué base apoya: es el único contrapiso de la fuente que no se titula «sobre terreno natural» (los ítems 6.2 a 6.4 sí lo hacen) y es el mismo que usa la partida hermana de contrapiso de hormigón de cascote sobre losa de 8 cm. La fuente da un solo espesor para este contrapiso (8 cm), así que las horas se aplican sin escalar a los 6 cm de esta partida. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3, cemento portland y banda perimetral de poliestireno expandido de 20 mm); esta partida tiene otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,36 h de oficial y 0,41 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,60 h de oficial y 0,30 h de ayudante por m²; materiales del banco por m²: 0,3 bolsas de 50 kg de cemento portland compuesto CPC40, 0,03 m³ de arena mediana y 0,05 m³ de arcilla expandida a granel; 0,03 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: el equipo de elevación mecánica ni su operador (la partida no lo computa); la banda perimetral de poliestireno expandido (la fuente lleva 0,1 m² por m²); la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. La arcilla expandida todavía no tiene precio en el banco, por lo que el importe de la partida queda incompleto hasta relevarlo.",
+      "text": "Contrapiso de hormigón liviano de arcilla expandida, cemento y arena sobre losa, en general, de 6 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-18T11:10:48.082Z",
+      "updatedAt": "2026-12-14T18:33:49.133Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -80,43 +80,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.55142907,
+          "quantity": 0.58501484,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.94530698,
+          "quantity": 1.00288258,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.3500786,
+          "quantity": 0.3294,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 7.79015215,
+          "quantity": 7.33,
           "ref": "mt-ar-cal-hidraulica-en-polvo-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.05313883,
+          "quantity": 0.05,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.10627766,
+          "quantity": 0.1,
           "ref": "mt-ar-cascote-de-ladrillo-triturado-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.07877558,
+          "quantity": 0.08357355,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -133,8 +133,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -142,12 +142,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 31644.12
+          "value": 32110.49
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -155,12 +155,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 33837.25
+          "value": 34437.21
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -168,12 +168,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 46834.99
+          "value": 48226.6
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -181,7 +181,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 51023.16
+          "value": 52669.85
         }
       ],
       "sources": [
@@ -193,7 +193,7 @@
         },
         {
           "code": "08.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -203,9 +203,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de cascotes de 12 cm con cal, 16,5 kg de cemento por m2. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 08.09: el costo de esta partida es el del rubro «Hormigón de cascotes e=12cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 19.466,88 de ejecución y $ 12.177,23 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,576 y las de materiales por 1,063. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Contrapiso de cascotes de 12 cm con cal, 16,5 kg de cemento por m2. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.281Z",
+      "updatedAt": "2026-12-14T19:06:29.945Z",
       "verification": {
         "findings": [
           "duplicate_candidate-07698a20a11083c5",
@@ -220,43 +220,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.55142907,
+          "quantity": 0.64768404,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.94530698,
+          "quantity": 1.11031549,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.1485677,
+          "quantity": 0.1128,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 12.96016068,
+          "quantity": 9.84,
           "ref": "mt-ar-cal-hidraulica-en-polvo-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.06585448,
+          "quantity": 0.05,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.13170895,
+          "quantity": 0.1,
           "ref": "mt-ar-cascote-de-ladrillo-triturado-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.07877558,
+          "quantity": 0.09252629,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -273,8 +273,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -282,12 +282,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 31644.11
+          "value": 32110.49
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -295,12 +295,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 33837.25
+          "value": 34686.45
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -308,12 +308,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 46834.99
+          "value": 49953.02
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -321,7 +321,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 51023.15
+          "value": 54872.25
         }
       ],
       "sources": [
@@ -333,7 +333,7 @@
         },
         {
           "code": "08.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -343,9 +343,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de cascotes de 12 cm con cal, 5,6 kg de cemento por m2. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 08.09: el costo de esta partida es el del rubro «Hormigón de cascotes e=12cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 19.466,88 de ejecución y $ 12.177,23 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,576 y las de materiales por 1,317. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Contrapiso de cascotes de 12 cm con cal, 5,6 kg de cemento por m2. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.281Z",
+      "updatedAt": "2026-12-14T19:06:29.948Z",
       "verification": {
         "findings": [
           "duplicate_candidate-0b11e317f929c834",
@@ -412,8 +412,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -425,8 +425,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -438,8 +438,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -451,8 +451,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -475,9 +475,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes con cal, de 15 cm de espesor, con 20,6 kg de cemento por m², incluidos el extendido y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítems 6.2 «Contrapiso sobre terreno natural de Hº simple e=10cm» y 6.3 «Contrapiso sobre terreno natural de Hº simple e=12cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asignan 0,30 h de oficial y 0,40 h de ayudante por m² a 10 cm, y 0,36 h de oficial y 0,44 h de ayudante por m² a 12 cm. La fuente da dos espesores del mismo trabajo y las horas se extrapolan linealmente a 15 cm: oficial 0,36 + (15 − 12) × 0,03 = 0,45 h; ayudante 0,44 + (15 − 12) × 0,02 = 0,50 h por m². La fuente es para contrapiso sobre terreno natural; la partida no indica el apoyo y se asimila a ese caso. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3 y cemento portland); esta partida es de hormigón de cascotes con cal, otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,44 h de oficial y 0,75 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,45 h de oficial y 0,50 h de ayudante por m²; materiales del banco por m²: 0,4118 bolsas de 50 kg de cemento portland compuesto CPC40, 9,16 kg de cal hidráulica en polvo, 0,06 m³ de arena mediana y 0,13 m³ de cascote de ladrillo triturado; 0,05 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón de cascotes con cal, de 15 cm de espesor, con 20,6 kg de cemento por m², incluidos el extendido y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.799Z",
+      "updatedAt": "2026-12-14T19:06:29.949Z",
       "verification": {
         "findings": [
           "duplicate_candidate-ca10fe8ac568313f"
@@ -543,8 +543,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -556,8 +556,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -569,8 +569,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -582,8 +582,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -606,9 +606,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes con cal, de 15 cm de espesor, con 7,5 kg de cemento por m², incluidos el extendido y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítems 6.2 «Contrapiso sobre terreno natural de Hº simple e=10cm» y 6.3 «Contrapiso sobre terreno natural de Hº simple e=12cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asignan 0,30 h de oficial y 0,40 h de ayudante por m² a 10 cm, y 0,36 h de oficial y 0,44 h de ayudante por m² a 12 cm. La fuente da dos espesores del mismo trabajo y las horas se extrapolan linealmente a 15 cm: oficial 0,36 + (15 − 12) × 0,03 = 0,45 h; ayudante 0,44 + (15 − 12) × 0,02 = 0,50 h por m². La fuente es para contrapiso sobre terreno natural; la partida no indica el apoyo y se asimila a ese caso. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3 y cemento portland); esta partida es de hormigón de cascotes con cal, otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,44 h de oficial y 0,75 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,45 h de oficial y 0,50 h de ayudante por m²; materiales del banco por m²: 0,15 bolsas de 50 kg de cemento portland compuesto CPC40, 12,3 kg de cal hidráulica en polvo, 0,04 m³ de arena mediana y 0,13 m³ de cascote de ladrillo triturado; 0,05 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón de cascotes con cal, de 15 cm de espesor, con 7,5 kg de cemento por m², incluidos el extendido y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.801Z",
+      "updatedAt": "2026-12-14T19:06:29.953Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -670,9 +670,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de horm. con arcilla exp. en azotea-con pend, espesor 0,10m. elevación por medios mecánicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de horm. con arcilla exp. en azotea-con pend, espesor 0,10m. elevación por medios mecánicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-10-07T11:53:31.062Z",
+      "updatedAt": "2026-12-14T18:33:49.134Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -734,9 +734,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón con arcilla exp.- sobre losa baja, espesor 0,18m-elevacion por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de hormigón con arcilla exp.- sobre losa baja, espesor 0,18m-elevacion por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-10-07T11:53:31.062Z",
+      "updatedAt": "2026-12-14T18:33:49.135Z",
       "verification": {
         "findings": [
           "duplicate_candidate-13ac274414c3a01f"
@@ -800,9 +800,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón liviano de arcilla expandida y cemento sobre losa, de 10 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítem 6.5 «Contrapiso Hº simple e=8cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,60 h de oficial y 0,30 h de ayudante por m². El ítem no indica sobre qué base apoya: es el único contrapiso de la fuente que no se titula «sobre terreno natural» (los ítems 6.2 a 6.4 sí lo hacen) y es el mismo que usa la partida hermana de contrapiso de hormigón de cascote sobre losa de 8 cm. La fuente da un solo espesor para este contrapiso (8 cm), así que las horas se aplican sin escalar a los 10 cm de esta partida. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3, cemento portland y banda perimetral de poliestireno expandido de 20 mm); esta partida tiene otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,39 h de oficial y 0,97 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,60 h de oficial y 0,30 h de ayudante por m²; materiales del banco por m²: 0,36 bolsas de 50 kg de cemento portland compuesto CPC40 y 0,11 m³ de arcilla expandida a granel; 0,05 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: el equipo de elevación mecánica ni su operador (la partida no lo computa); la banda perimetral de poliestireno expandido (la fuente lleva 0,1 m² por m²); la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. La arcilla expandida todavía no tiene precio en el banco, por lo que el importe de la partida queda incompleto hasta relevarlo.",
+      "text": "Contrapiso de hormigón liviano de arcilla expandida y cemento sobre losa, de 10 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-18T11:10:48.086Z",
+      "updatedAt": "2026-12-14T18:33:49.135Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -813,43 +813,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.45571388,
+          "quantity": 0.53054125,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.90212747,
+          "quantity": 1.05025513,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.12352694,
+          "quantity": 0.094,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 10.77575408,
+          "quantity": 8.2,
           "ref": "mt-ar-cal-hidraulica-en-polvo-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.05256465,
+          "quantity": 0.04,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.11827047,
+          "quantity": 0.09,
           "ref": "mt-ar-cascote-de-ladrillo-triturado-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.04650142,
+          "quantity": 0.05413686,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -866,8 +866,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -875,12 +875,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 27857.42
+          "value": 28270.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -888,12 +888,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 29838.95
+          "value": 30577.24
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -901,12 +901,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41666.28
+          "value": 44346.59
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -914,7 +914,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 45343.02
+          "value": 48627.04
         }
       ],
       "sources": [
@@ -926,7 +926,7 @@
         },
         {
           "code": "08.08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -936,9 +936,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes en azotea-con pend, espesor 0,10m. elevación por medios mecánicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 08.08: el costo de esta partida es el del rubro «Hormigón de cascotes e=10cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 17.537,73 de ejecución y $ 10.319,69 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,93 y las de materiales por 1,314. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Contrapiso de hormigón de cascotes en azotea-con pend, espesor 0,10m. elevación por medios mecánicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.283Z",
+      "updatedAt": "2026-12-14T19:06:29.968Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1002,8 +1002,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1015,8 +1015,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1028,8 +1028,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1041,8 +1041,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1065,9 +1065,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón pobre de cascotes de 20 cm de espesor, incluida la nivelación de la superficie. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítems 6.2 «Contrapiso sobre terreno natural de Hº simple e=10cm» y 6.3 «Contrapiso sobre terreno natural de Hº simple e=12cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asignan 0,30 h de oficial y 0,40 h de ayudante por m² a 10 cm, y 0,36 h de oficial y 0,44 h de ayudante por m² a 12 cm. La fuente da dos espesores del mismo trabajo y las horas se extrapolan linealmente a 20 cm: oficial 0,36 + (20 − 12) × 0,03 = 0,60 h; ayudante 0,44 + (20 − 12) × 0,02 = 0,60 h por m². Es una extrapolación de 8 cm por encima del mayor espesor de la fuente, a contrastar. La fuente es para contrapiso sobre terreno natural; la partida no indica el apoyo y se asimila a ese caso. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3 y cemento portland); esta partida es de hormigón pobre de cascotes, otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,58 h de oficial y 0,97 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,60 h de oficial y 0,60 h de ayudante por m²; materiales del banco por m²: 0,188 bolsas de 50 kg de cemento portland compuesto CPC40, 16,4 kg de cal hidráulica en polvo, 0,09 m³ de arena mediana y 0,17 m³ de cascote de ladrillo triturado; 0,05 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón pobre de cascotes de 20 cm de espesor, incluida la nivelación de la superficie. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. NO INCLUYE: la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.809Z",
+      "updatedAt": "2026-12-14T19:06:29.970Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1131,8 +1131,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1144,8 +1144,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1157,8 +1157,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1170,8 +1170,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1194,9 +1194,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes- sobre losa baja-baño, espesor 0,18m-elevacion por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de hormigón de cascotes- sobre losa baja-baño, espesor 0,18m-elevacion por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.811Z",
+      "updatedAt": "2026-12-14T19:06:29.972Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1260,8 +1260,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1273,8 +1273,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1286,8 +1286,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1299,8 +1299,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1323,9 +1323,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes sobre losa, en general, de 6 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítem 6.5 «Contrapiso Hº simple e=8cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,60 h de oficial y 0,30 h de ayudante por m². El ítem no indica sobre qué base apoya: es el único contrapiso de la fuente que no se titula «sobre terreno natural» (los ítems 6.2 a 6.4 sí lo hacen) y es el mismo que usa la partida hermana de contrapiso de hormigón de cascote sobre losa de 8 cm. La fuente da un solo espesor para este contrapiso (8 cm), así que las horas se aplican sin escalar a los 6 cm de esta partida. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3, cemento portland y banda perimetral de poliestireno expandido de 20 mm); esta partida tiene otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,36 h de oficial y 0,41 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,60 h de oficial y 0,30 h de ayudante por m²; materiales del banco por m²: 0,0564 bolsas de 50 kg de cemento portland compuesto CPC40, 4,92 kg de cal hidráulica en polvo, 0,03 m³ de arena mediana y 0,05 m³ de cascote de ladrillo triturado; 0,03 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: el equipo de elevación mecánica ni su operador (la partida no lo computa); la banda perimetral de poliestireno expandido (la fuente lleva 0,1 m² por m²); la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón de cascotes sobre losa, en general, de 6 cm de espesor, con elevación de los materiales por medios mecánicos. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.812Z",
+      "updatedAt": "2026-12-14T19:06:29.973Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1336,43 +1336,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.39246925,
+          "quantity": 0.45691198,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.97614147,
+          "quantity": 1.13642209,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.12352694,
+          "quantity": 0.094,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 10.77575408,
+          "quantity": 8.2,
           "ref": "mt-ar-cal-hidraulica-en-polvo-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.05256465,
+          "quantity": 0.04,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.11827047,
+          "quantity": 0.09,
           "ref": "mt-ar-cascote-de-ladrillo-triturado-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.05031657,
+          "quantity": 0.05857846,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1389,8 +1389,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1398,12 +1398,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 27857.42
+          "value": 28270.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1411,12 +1411,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 29842.53
+          "value": 30581.41
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1424,12 +1424,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41817.34
+          "value": 44522.46
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1437,7 +1437,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 45338.95
+          "value": 48622.31
         }
       ],
       "sources": [
@@ -1449,7 +1449,7 @@
         },
         {
           "code": "08.08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -1459,9 +1459,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascotes- sobre losa, espesor 0,10m-elevacion por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 08.08: el costo de esta partida es el del rubro «Hormigón de cascotes e=10cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 17.537,73 de ejecución y $ 10.319,69 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,006 y las de materiales por 1,314. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Contrapiso de hormigón de cascotes- sobre losa, espesor 0,10m-elevacion por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.284Z",
+      "updatedAt": "2026-12-14T19:06:29.975Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1525,8 +1525,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1534,12 +1534,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 34485.7
+          "value": 34501.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1547,12 +1547,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 35895.86
+          "value": 35911.5
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1560,12 +1560,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 44065.44
+          "value": 44081.08
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1573,7 +1573,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 46999.36
+          "value": 47015
         }
       ],
       "sources": [
@@ -1588,9 +1588,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón pobre de cascotes con cemento de albañilería, de 15 cm de espesor, como base para recibir hormigón elaborado armado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítems 6.2 «Contrapiso sobre terreno natural de Hº simple e=10cm» y 6.3 «Contrapiso sobre terreno natural de Hº simple e=12cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asignan 0,30 h de oficial y 0,40 h de ayudante por m² a 10 cm, y 0,36 h de oficial y 0,44 h de ayudante por m² a 12 cm. La fuente da dos espesores del mismo trabajo y las horas se extrapolan linealmente a 15 cm: oficial 0,36 + (15 − 12) × 0,03 = 0,45 h; ayudante 0,44 + (15 − 12) × 0,02 = 0,50 h por m². La fuente es para contrapiso sobre terreno natural; la partida no indica el apoyo y se asimila a ese caso. La fuente computa hormigón simple de ripio (arena mediana lavada, ripio zarandeado 1/3 y cemento portland); esta partida es de hormigón pobre de cascotes con cemento de albañilería, otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,16 h de oficial y 0,70 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,45 h de oficial y 0,50 h de ayudante por m²; materiales del banco por m²: 34 kg de cemento de albañilería, 0,066 m³ de arena fina, 0,128 m³ de cascote de ladrillo triturado y 0,075 baldes de 20 l de imprimación asfáltica; 0,01 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: el hormigón elaborado armado que recibe ni su armadura; la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón pobre de cascotes con cemento de albañilería, de 15 cm de espesor, como base para recibir hormigón elaborado armado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. NO INCLUYE: el hormigón elaborado armado que recibe ni su armadura; la preparación y la compactación del terreno; el film de polietileno o la capa aisladora bajo el contrapiso.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.816Z",
+      "updatedAt": "2026-12-14T19:06:29.979Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1648,8 +1648,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1661,8 +1661,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1674,8 +1674,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1687,8 +1687,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1711,9 +1711,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón simple, espesor 0,10 m. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de hormigón simple, espesor 0,10 m. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.818Z",
+      "updatedAt": "2026-12-14T19:06:29.981Z",
       "verification": {
         "findings": [
           "duplicate_candidate-cd1dba21e76b3a22"
@@ -1773,8 +1773,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1786,8 +1786,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1799,8 +1799,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1812,8 +1812,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1836,9 +1836,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón simple, espesor 0,20 m. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de hormigón simple, espesor 0,20 m. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.820Z",
+      "updatedAt": "2026-12-14T19:06:29.983Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1896,8 +1896,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1909,8 +1909,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1922,8 +1922,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1935,8 +1935,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1959,9 +1959,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de perlita exp. sobre losa, espesor 0,06m-elevacion por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de perlita exp. sobre losa, espesor 0,06m-elevacion por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.822Z",
+      "updatedAt": "2026-12-14T19:06:29.985Z",
       "verification": {
         "findings": [
           "duplicate_candidate-189bb1683b8564b2",
@@ -2022,8 +2022,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2035,8 +2035,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2048,8 +2048,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2061,8 +2061,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2085,9 +2085,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de perlita exp. sobre losa, espesor 0,08m-elevación por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de perlita exp. sobre losa, espesor 0,08m-elevación por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.823Z",
+      "updatedAt": "2026-12-14T19:06:29.988Z",
       "verification": {
         "findings": [
           "duplicate_candidate-0776ae2ab8e2f27e"
@@ -2147,8 +2147,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2160,8 +2160,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2173,8 +2173,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2186,8 +2186,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2210,9 +2210,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de perlitas de poliestireno exp. sobre losa, espesor 0,10m. elevación por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de perlitas de poliestireno exp. sobre losa, espesor 0,10m. elevación por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.825Z",
+      "updatedAt": "2026-12-14T19:06:29.990Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2270,8 +2270,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2283,8 +2283,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2296,8 +2296,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2309,8 +2309,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2333,9 +2333,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de suelo cemento, espesor 15 cm-mezclado a mano-. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de suelo cemento, espesor 15 cm-mezclado a mano-. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.826Z",
+      "updatedAt": "2026-12-14T19:06:29.994Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2393,8 +2393,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2406,8 +2406,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2419,8 +2419,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2432,8 +2432,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2456,9 +2456,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de vermiculita exp. sobre losa, espesor 0,06m-elevacion por medios mecanicos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso de vermiculita exp. sobre losa, espesor 0,06m-elevacion por medios mecanicos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.827Z",
+      "updatedAt": "2026-12-14T19:06:29.997Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2522,8 +2522,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2535,8 +2535,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2548,8 +2548,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2561,8 +2561,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2585,9 +2585,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso de hormigón de cascote armado con malla de 6 mm de diámetro en cuadrícula de 15 x 15 cm, de 12 cm de espesor, incluidos la colocación de la malla, el extendido, el reglado y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítem 6.4 «Contrapiso sobre terreno natural de Hº armado e=12cm con malla Q92» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,50 h de oficial y 0,50 h de ayudante por m², el mismo ítem que usa la partida hermana de contrapiso de hormigón armado con malla Q92 de 12 cm. Mismo espesor que la fuente, así que las horas se aplican tal cual. La fuente es para contrapiso sobre terreno natural; la partida no indica el apoyo y se asimila a ese caso. La fuente computa hormigón simple de ripio, malla Q131 (aunque el título del ítem nombra la Q92) y alquitrán; esta partida es de hormigón de cascote con malla electrosoldada Q188, otra especificación de material, por eso de la fuente se toman solo las horas y se conservan los materiales del banco, cuyos consumos todavía no tienen fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,60 h de oficial y 0,65 h de ayudante por m²; los materiales no cambian), que no tenían una fuente que se pudiera cotejar. INCLUYE: 0,50 h de oficial y 0,50 h de ayudante por m²; materiales del banco por m²: 0,76 bolsas de 50 kg de cemento portland compuesto CPC40, 0,08 m³ de arena mediana, 0,08 m³ de cascote de ladrillo triturado y 0,0764 paños de malla electrosoldada Q188 de 2,40 x 6,00 m (1,1 m² de malla por m²); 0,05 h de equipos y herramientas menores, línea que ya tenía la partida y que no tiene fuente declarada. NO INCLUYE: la preparación y la compactación del terreno; el alquitrán que computa la fuente (0,6 kg por m²); el film de polietileno o la capa aisladora bajo el contrapiso; la carpeta de nivelación ni el solado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Contrapiso de hormigón de cascote armado con malla de 6 mm de diámetro en cuadrícula de 15 x 15 cm, de 12 cm de espesor, incluidos la colocación de la malla, el extendido, el reglado y el nivelado. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.830Z",
+      "updatedAt": "2026-12-14T19:06:30.000Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2645,8 +2645,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2658,8 +2658,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2671,8 +2671,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2684,8 +2684,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2708,9 +2708,9 @@
       "tags": [
         "contrapisos"
       ],
-      "text": "Contrapiso hormigón de vermiculita sobre losa, espesor 0,10 m. como aislación acústica. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Contrapiso hormigón de vermiculita sobre losa, espesor 0,10 m. como aislación acústica. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.833Z",
+      "updatedAt": "2026-12-14T19:06:30.005Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2718,5 +2718,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

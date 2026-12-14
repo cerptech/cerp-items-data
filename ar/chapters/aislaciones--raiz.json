@@ -57,8 +57,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -66,12 +66,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 50257.02
+          "value": 50404.55
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -79,12 +79,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 52156.64
+          "value": 52304.16
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -92,12 +92,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 63469.15
+          "value": 63616.67
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -105,7 +105,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 67027.02
+          "value": 67174.54
         }
       ],
       "sources": [
@@ -120,9 +120,9 @@
       "tags": [
         "aislaciones"
       ],
-      "text": "Capa de asfalto en caliente de 10 kg/m2 sobre superficie semialisada. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Capa de asfalto en caliente de 10 kg/m2 sobre superficie semialisada. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.748Z",
+      "updatedAt": "2026-12-14T19:06:29.838Z",
       "verification": {
         "findings": [
           "duplicate_candidate-f9a34fddc62db42f"
@@ -182,8 +182,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -191,12 +191,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 96223.47
+          "value": 96370.99
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -204,12 +204,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 97755.33
+          "value": 97902.85
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -217,12 +217,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 106903.16
+          "value": 107050.69
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -230,7 +230,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 109739.72
+          "value": 109887.25
         }
       ],
       "sources": [
@@ -245,9 +245,9 @@
       "tags": [
         "aislaciones"
       ],
-      "text": "Capa de asfalto en caliente de 26 kg/m2 sobre superficie semialisada. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Capa de asfalto en caliente de 26 kg/m2 sobre superficie semialisada. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.750Z",
+      "updatedAt": "2026-12-14T19:06:29.839Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -255,5 +255,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

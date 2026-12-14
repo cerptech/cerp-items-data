@@ -63,8 +63,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -72,12 +72,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 39830.49
+          "value": 40200.67
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -85,12 +85,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41286.99
+          "value": 41657.16
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -98,12 +98,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 48526.24
+          "value": 48896.41
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -111,7 +111,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 52824.64
+          "value": 53194.81
         }
       ],
       "sources": [
@@ -126,9 +126,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Cielorraso de madera fenolico multilaminado. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Cielorraso de madera fenolico multilaminado. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.775Z",
+      "updatedAt": "2026-12-14T19:06:29.896Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -192,8 +192,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -201,12 +201,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 20485.83
+          "value": 20605.16
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -214,12 +214,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 21824.48
+          "value": 21943.81
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -227,12 +227,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 28072.12
+          "value": 28191.45
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -240,7 +240,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 32491.58
+          "value": 32610.91
         }
       ],
       "sources": [
@@ -255,9 +255,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Cielorraso de yeso aplicado con adhesivo sobre losa, placas pegadas con adhesivo sobre losa. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Cielorraso de yeso aplicado con adhesivo sobre losa, placas pegadas con adhesivo sobre losa. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.778Z",
+      "updatedAt": "2026-12-14T19:06:29.905Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -268,43 +268,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.72951699,
+          "quantity": 1.31457993,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.59273255,
+          "quantity": 1.06809619,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 2.0207154,
+          "quantity": 1.1,
           "ref": "mt-ar-machimbre-cepillado-de-3-4-x-4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.918507,
+          "quantity": 0.5,
           "ref": "mt-ar-liston-de-saligna-de-2x3-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.918507,
+          "quantity": 0.5,
           "ref": "mt-ar-liston-cepillado-de-1-x-1-1-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.1837014,
+          "quantity": 0.1,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.00455948,
+          "quantity": 0.00821612,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -322,7 +322,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -330,12 +330,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 47992.42
+          "value": 48314.67
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -343,12 +343,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 49973.88
+          "value": 51885.22
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -356,12 +356,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 61261.8
+          "value": 72225.91
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -369,7 +369,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 65629.76
+          "value": 80096.91
         }
       ],
       "sources": [
@@ -381,7 +381,7 @@
         },
         {
           "code": "09.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -391,9 +391,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Cielorraso de machimbre cepillado de 3/4 x 4 pulgadas suspendido bajo losa, clavado sobre una estructura de listones de saligna de 2x3 pulgadas y listones cepillados de 1 x 1 1/2 pulgadas. Medida por metro cuadrado de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: \"Coeficientes de Consumo\" de la cátedra de Organización y Conducción de Obras de la FACET, Universidad Nacional de Tucumán (documento sin fecha), ítem \"Cielorrasos – Madera machimbrada con aislante de telgopor\" (página 9), que asigna 1,60 h de oficial y 1,30 h de ayudante por m². Se tomó solo la mano de obra: la fuente describe machimbre de 1x6 pulgadas (10,50 pie² por m²) sobre tirantes de 2x3 pulgadas (7,21 pie²), con aislante de telgopor de 4,5 cm (1,00 m²) y 8 tornillos con arandela, y esta partida tiene otra especificación de materiales (machimbre de 3/4 x 4 pulgadas, listones y clavos, sin aislante), así que se conservan los materiales que ya tenía. Las cantidades de esos materiales (machimbre, listones y clavos) y la línea de equipos y herramientas menores son las que ya tenía la partida y no tienen fuente declarada. Las horas de la fuente incluyen la colocación del telgopor, que esta partida no lleva. Es el mismo criterio que el de la partida «Cielorraso de machimbre de pino de 1/2 pulgada». CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,25 h de oficial especializado y 0,25 h de ayudante), que no tenían una fuente que se pudiera cotejar. La fuente usa la categoría Oficial, por eso la mano de obra pasa de oficial especializado a oficial. INCLUYE: 1,60 h de oficial y 1,30 h de ayudante; 1,10 m² de machimbre cepillado de 3/4 x 4 pulgadas; 0,50 m de listón de saligna de 2x3 pulgadas; 0,50 m de listón cepillado de 1 x 1 1/2 pulgadas; 0,10 kg de clavos de punta París de 2 pulgadas; 0,01 h de equipos y herramientas menores. NO INCLUYE: aislante térmico (la fuente lleva 1,00 m² de telgopor de 4,5 cm y 8 tornillos con arandela por m²), ni barnizado, lustre o pintura de la madera. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 09.02: el costo de esta partida es el del rubro «Madera machimbrada (suspendido c/estructura de madera)» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 17.643,92 de ejecución y $ 30.348,50 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,456 y las de materiales por 1,837. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Cielorraso de machimbre cepillado de 3/4 x 4 pulgadas suspendido bajo losa, clavado sobre una estructura de listones de saligna de 2x3 pulgadas y listones cepillados de 1 x 1 1/2 pulgadas. Medida por metro cuadrado de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 1,31 h de oficial y 1,07 h de ayudante; 1,10 m² de machimbre cepillado de 3/4 x 4 pulgadas; 0,50 m de listón de saligna de 2x3 pulgadas; 0,50 m de listón cepillado de 1 x 1 1/2 pulgadas; 0,10 kg de clavos de punta París de 2 pulgadas; 0,01 h de equipos y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.275Z",
+      "updatedAt": "2026-12-14T19:06:29.907Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -404,55 +404,55 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.48493992,
+          "quantity": 0.32078776,
           "ref": "mo-ar-oficial-especializado-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.48493992,
+          "quantity": 0.32078776,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.0834269,
+          "quantity": 1.5,
           "ref": "mt-ar-perfil-perimetral-para-cielorraso",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.15565536,
+          "quantity": 1.6,
           "ref": "mt-ar-perfil-larguero-para-cielorraso-desmontable",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.15565536,
+          "quantity": 1.6,
           "ref": "mt-ar-perfil-travesano-para-cielorraso-desmontable",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.33370759,
+          "quantity": 6,
           "ref": "mt-ar-fijacion-de-tornillo-y-taco",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.93896998,
+          "quantity": 1.3,
           "ref": "mt-ar-alambre-galvanizado-n-14",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.75839883,
+          "quantity": 1.05,
           "ref": "mt-ar-placa-de-cielorraso-desmontable-de-0-61-x-0-61-m",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01077644,
+          "quantity": 0.00712862,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -470,7 +470,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -478,12 +478,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 27053.71
+          "value": 27323.77
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -491,12 +491,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 28623.3
+          "value": 28362.05
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -504,12 +504,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 36424.63
+          "value": 33522.63
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -517,7 +517,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41056.78
+          "value": 36586.8
         }
       ],
       "sources": [
@@ -529,7 +529,7 @@
         },
         {
           "code": "09.08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -539,9 +539,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Cielorraso suspendido desmontable tipo durlock, modulacion 0,61 x 0,61 m. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 09.08: el costo de esta partida es el del rubro «Placa vinílica texturada desmontable, s/aislación» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 14.013,88 de ejecución y $ 13.039,83 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,078 y las de materiales por 0,722. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Cielorraso suspendido desmontable tipo durlock, modulacion 0,61 x 0,61 m. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.276Z",
+      "updatedAt": "2026-12-14T19:06:29.916Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -605,8 +605,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -614,12 +614,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 20133.94
+          "value": 20156.29
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -627,12 +627,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 21774.27
+          "value": 21796.62
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -640,12 +640,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 29724.26
+          "value": 29746.61
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -653,7 +653,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 34799.58
+          "value": 34821.93
         }
       ],
       "sources": [
@@ -668,9 +668,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Engrosado de yeso a la cal. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Engrosado de yeso a la cal. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.854Z",
+      "updatedAt": "2026-12-14T19:06:30.033Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -722,8 +722,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -731,12 +731,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 23594.41
+          "value": 23706.16
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -744,12 +744,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 25650.31
+          "value": 25762.06
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -757,12 +757,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 35564.39
+          "value": 35676.14
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -770,7 +770,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41983.38
+          "value": 42095.13
         }
       ],
       "sources": [
@@ -785,9 +785,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Engrosado de yeso reforzado con cemento, usado bajo revestimientos que exigen sup.lisa. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Engrosado de yeso reforzado con cemento, usado bajo revestimientos que exigen sup.lisa. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.855Z",
+      "updatedAt": "2026-12-14T19:06:30.040Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -845,8 +845,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -854,12 +854,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 41278.99
+          "value": 41669.14
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -867,12 +867,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 44144.69
+          "value": 44534.84
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -880,12 +880,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 60283.15
+          "value": 60673.31
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -893,7 +893,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 66840.05
+          "value": 67230.21
         }
       ],
       "sources": [
@@ -908,9 +908,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Estructura de hierro redondo para cielorrasos suspendidos, colgados de losa. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Estructura de hierro redondo para cielorrasos suspendidos, colgados de losa. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.859Z",
+      "updatedAt": "2026-12-14T19:06:30.054Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -974,8 +974,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -983,12 +983,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 36108.77
+          "value": 36118.17
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -996,12 +996,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 38877.32
+          "value": 38886.73
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1009,12 +1009,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 54687.21
+          "value": 54696.62
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1022,7 +1022,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 60741.53
+          "value": 60750.94
         }
       ],
       "sources": [
@@ -1037,9 +1037,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Estructura de madera para cielorrasos suspendidos, para luces entre 3 y 5 mts. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Estructura de madera para cielorrasos suspendidos, para luces entre 3 y 5 mts. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.860Z",
+      "updatedAt": "2026-12-14T19:06:30.055Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1103,8 +1103,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1112,12 +1112,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 60200.58
+          "value": 60559.79
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1125,12 +1125,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 63285.12
+          "value": 63644.33
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1138,12 +1138,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 80730.41
+          "value": 81089.63
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1151,7 +1151,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 87692.53
+          "value": 88051.75
         }
       ],
       "sources": [
@@ -1166,9 +1166,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Estructura independiente de hierro para cielorrasos susp, de perfiles metálicos y hierros redondos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Estructura independiente de hierro para cielorrasos susp, de perfiles metálicos y hierros redondos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.862Z",
+      "updatedAt": "2026-12-14T19:06:30.056Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1214,8 +1214,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1227,8 +1227,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1240,8 +1240,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1253,8 +1253,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1277,9 +1277,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Fino de base cementicia-con mezcla predosificada. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Fino de base cementicia-con mezcla predosificada. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.909Z",
+      "updatedAt": "2026-12-14T19:06:30.147Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1290,25 +1290,25 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.5956708,
+          "quantity": 0.6187558,
           "ref": "mo-ar-oficial-especializado-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.67012965,
+          "quantity": 0.69610028,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 5.75905809,
+          "quantity": 4.3,
           "ref": "mt-ar-yeso-en-bolsa-de-25-kg-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01489177,
+          "quantity": 0.0154689,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1325,8 +1325,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1334,12 +1334,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 19709.12
+          "value": 20041.11
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1347,12 +1347,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 21741.23
+          "value": 22151.97
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1360,12 +1360,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 31992.54
+          "value": 32800.57
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1373,7 +1373,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 37815.13
+          "value": 38848.81
         }
       ],
       "sources": [
@@ -1385,7 +1385,7 @@
         },
         {
           "code": "07.06",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -1395,9 +1395,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Fino de yeso sobre grueso a la cal, tambien para aplicar sobre cualquier otra sup.lisa. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 07.06: el costo de esta partida es el del rubro «Fino/Estucado de yeso» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 18.121,11 de ejecución y $ 1.588,00 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,489 y las de materiales por 1,339. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Fino de yeso sobre grueso a la cal, tambien para aplicar sobre cualquier otra sup.lisa. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.302Z",
+      "updatedAt": "2026-12-14T19:06:30.149Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1443,8 +1443,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1456,8 +1456,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1469,8 +1469,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1482,8 +1482,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1506,9 +1506,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Fino predosificado bajo losa, terminación al fieltro. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Fino predosificado bajo losa, terminación al fieltro. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.912Z",
+      "updatedAt": "2026-12-14T19:06:30.153Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1554,8 +1554,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1567,8 +1567,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1580,8 +1580,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1593,8 +1593,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1617,9 +1617,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Fino predosificado bajo losa, terminación fratasada. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Fino predosificado bajo losa, terminación fratasada. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.913Z",
+      "updatedAt": "2026-12-14T19:06:30.160Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1677,8 +1677,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1690,8 +1690,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1703,8 +1703,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1716,8 +1716,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1740,9 +1740,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Grueso bajo fino a la cal, mezcla: 1/8 : 1 : 3. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Grueso bajo fino a la cal, mezcla: 1/8 : 1 : 3. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.915Z",
+      "updatedAt": "2026-12-14T19:06:30.162Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1800,8 +1800,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1813,8 +1813,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1826,8 +1826,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1839,8 +1839,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1863,9 +1863,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Grueso bajo fino cementicio, mezcla: 1 : 1 : 5. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Grueso bajo fino cementicio, mezcla: 1 : 1 : 5. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.917Z",
+      "updatedAt": "2026-12-14T19:06:30.164Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1923,8 +1923,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1936,8 +1936,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1949,8 +1949,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1962,8 +1962,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1986,9 +1986,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Grueso bajo yeso, mezcla: 1/4 : 1 : 3. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Grueso bajo yeso, mezcla: 1/4 : 1 : 3. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.919Z",
+      "updatedAt": "2026-12-14T19:06:30.166Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2040,8 +2040,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2053,8 +2053,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2066,8 +2066,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2079,8 +2079,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2103,9 +2103,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Salpicado de concreto sobre losa para recibir grueso, mezcla: 1 : 3. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Salpicado de concreto sobre losa para recibir grueso, mezcla: 1 : 3. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.102Z",
+      "updatedAt": "2026-12-14T19:06:30.440Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2157,8 +2157,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2170,8 +2170,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2183,8 +2183,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2196,8 +2196,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2220,9 +2220,9 @@
       "tags": [
         "cielorrasos"
       ],
-      "text": "Salpicado de concreto sobre metal desplegado, mezcla 1 : 3. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Salpicado de concreto sobre metal desplegado, mezcla 1 : 3. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.103Z",
+      "updatedAt": "2026-12-14T19:06:30.445Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2230,5 +2230,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

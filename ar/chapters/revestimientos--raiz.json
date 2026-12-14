@@ -58,7 +58,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -71,7 +71,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -84,7 +84,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -97,7 +97,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -120,9 +120,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Colocación de guardas cerámicas, sobre revoque grueso existente. Análisis de precio unitario. Medida por m. Precio computado desde la descomposición.",
+      "text": "Colocación de guardas cerámicas, sobre revoque grueso existente. Medida por m.",
       "unit": "m",
-      "updatedAt": "2026-11-06T14:19:15.055Z",
+      "updatedAt": "2026-12-14T18:34:02.496Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -163,7 +163,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -176,7 +176,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -189,7 +189,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -202,7 +202,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -225,9 +225,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento con madera sobre escalera de hormigón, ancho 0,90 m,zócalo rampante,tramos rectos. Análisis de precio unitario. Medida por u. Precio computado desde la descomposición.",
+      "text": "Revestimiento con madera sobre escalera de hormigón, ancho 0,90 m,zócalo rampante,tramos rectos. Medida por u.",
       "unit": "u",
-      "updatedAt": "2026-11-06T14:19:15.746Z",
+      "updatedAt": "2026-12-14T18:34:03.091Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -238,37 +238,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.11907891,
+          "quantity": 0.87692773,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.69942432,
+          "quantity": 0.54807983,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.88383435,
+          "quantity": 1.05,
           "ref": "mt-ar-azulejo-15x15-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.525241,
+          "quantity": 3,
           "ref": "mt-ar-adhesivo-para-placas-aislantes",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.1683494,
+          "quantity": 0.2,
           "ref": "mt-ar-pastina-para-juntas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01614056,
+          "quantity": 0.012648,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -286,7 +286,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -294,12 +294,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 55923.49
+          "value": 56520.1
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -307,12 +307,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 58669.61
+          "value": 58672
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -320,12 +320,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 74101.07
+          "value": 70764.34
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -333,7 +333,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 80427.46
+          "value": 75721.79
         }
       ],
       "sources": [
@@ -345,7 +345,7 @@
         },
         {
           "code": "10.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -355,9 +355,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de azulejos 15x15 colocados con adhesivo. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 10.02: el costo de esta partida es el del rubro «Cerámicos esmaltados» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 24.524,13 de ejecución y $ 31.399,36 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,076 y las de materiales por 0,842. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Revestimiento de azulejos 15x15 colocados con adhesivo. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.319Z",
+      "updatedAt": "2026-12-14T19:06:30.344Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -427,8 +427,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -440,8 +440,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -453,8 +453,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -466,8 +466,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -490,9 +490,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de paramento con azulejos de 15x15 cm asentados con mezcla de cemento, cal y arena mediana, con juntas tomadas. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: \"Coeficientes de Consumo\" de la cátedra de Organización y Conducción de Obras de la FACET, Universidad Nacional de Tucumán (documento sin fecha), ítem \"Azulejo con mezcla\" (página 7), que asigna 1,70 h de oficial y 0,80 h de ayudante por m², con 1,05 m² de azulejos, 2,00 kg de cemento, 2,90 kg de cal, 0,30 kg de cemento blanco y 0,03 m³ de arena mediana. Adaptación: el cemento se pasa a bolsa de 50 kg (2 kg / 50 = 0,04 bolsa) y la cal a bolsa de 25 kg de cal hidratada (2,9 kg / 25 = 0,116 bolsa); la arena fina que tenía la partida se reemplaza por arena mediana, que es la que indica la fuente. La fuente toma las juntas con 0,30 kg de cemento blanco, que el banco no tiene: la partida conserva los 0,20 kg de pastina para juntas que ya tenía, y la línea de equipos y herramientas menores (0,02 h por m²) queda como estaba; ninguna de las dos tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (1,29 h de oficial y 0,77 h de ayudante; 0,054 bolsa de cemento, 0,1096 bolsa de cal y 0,018 m³ de arena fina por m²), que no tenían una fuente que se pudiera cotejar. INCLUYE: 1,70 h de oficial y 0,80 h de ayudante; 1,05 m² de azulejo de 15x15 cm; 0,04 bolsa de cemento portland; 0,116 bolsa de cal hidratada; 0,03 m³ de arena mediana; 0,20 kg de pastina para juntas; 0,02 h de equipos y herramientas menores. NO INCLUYE: los 0,30 kg de cemento blanco por m² que la fuente lleva para el tomado de juntas, el revoque grueso de base, guardacantos ni piezas especiales. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Revestimiento de paramento con azulejos de 15x15 cm asentados con mezcla de cemento, cal y arena mediana, con juntas tomadas. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 1,70 h de oficial y 0,80 h de ayudante; 1,05 m² de azulejo de 15x15 cm; 0,04 bolsa de cemento portland; 0,116 bolsa de cal hidratada; 0,03 m³ de arena mediana; 0,20 kg de pastina para juntas; 0,02 h de equipos y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.051Z",
+      "updatedAt": "2026-12-14T19:06:30.346Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -551,7 +551,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -564,7 +564,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -577,7 +577,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -590,7 +590,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -613,9 +613,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de azulejos 15x15-decorados-no ortogonal, con junta cerrada, colocados con adhesivo. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Revestimiento de azulejos 15x15-decorados-no ortogonal, con junta cerrada, colocados con adhesivo. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-06T14:19:15.757Z",
+      "updatedAt": "2026-12-14T18:34:03.097Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -691,8 +691,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -704,8 +704,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -717,8 +717,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -730,8 +730,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -754,9 +754,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de cerámicos sobre escalera de hormigón, con nariz de madera, zócalo cerámico. Análisis de precio unitario. Medida por u. Precio computado desde la descomposición.",
+      "text": "Revestimiento de cerámicos sobre escalera de hormigón, con nariz de madera, zócalo cerámico. Medida por u.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:06:23.056Z",
+      "updatedAt": "2026-12-14T19:06:30.348Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -826,8 +826,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -839,8 +839,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -852,8 +852,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -865,8 +865,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -889,9 +889,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de escalones con ladrillos de máquina, sobre terreno natural con base H° pobre. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Revestimiento de escalones con ladrillos de máquina, sobre terreno natural con base H° pobre. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.057Z",
+      "updatedAt": "2026-12-14T19:06:30.352Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -956,7 +956,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -969,7 +969,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -982,7 +982,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -995,7 +995,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1018,9 +1018,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de madera machihembrada. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Revestimiento de madera machihembrada. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-06T14:19:15.773Z",
+      "updatedAt": "2026-12-14T18:34:03.104Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1078,8 +1078,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1091,8 +1091,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1104,8 +1104,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1117,8 +1117,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1141,9 +1141,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de paramento con piedra natural en placas de 1,2 cm de espesor, asentadas con mortero de cemento y arena mediana. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra: ítem 8.4 «Revestimiento piedra laja» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 1,48 h de oficial y 0,88 h de ayudante por m². Se tomó solo la mano de obra: la fuente coloca 1,30 m² de piedra laja «lince color óxido» con 4,85 kg de pegamento para cerámico impermeable por m², y esta partida tiene otra especificación de materiales (piedra natural medida en kg y asentada con mortero de cemento y arena), así que se conservan los materiales que ya tenía; sus consumos y la línea de equipos y herramientas menores no tienen fuente declarada. Las horas de la fuente son las de una colocación con pegamento; esta partida asienta la piedra con mortero. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,60 h de oficial y 0,40 h de ayudante), que no tenían una fuente que se pudiera cotejar. INCLUYE: 1,48 h de oficial y 0,88 h de ayudante; 28 kg de piedra natural; 0,262 bolsa de cemento portland; 0,033 m³ de arena mediana; 0,02 h de equipos y herramientas menores. NO INCLUYE: revoque grueso de base, sellado o impermeabilización de la piedra, tomado de juntas ni piezas de remate. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Revestimiento de paramento con piedra natural en placas de 1,2 cm de espesor, asentadas con mortero de cemento y arena mediana. Medida por m² de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: 1,48 h de oficial y 0,88 h de ayudante; 28 kg de piedra natural; 0,262 bolsa de cemento portland; 0,033 m³ de arena mediana; 0,02 h de equipos y herramientas menores. NO INCLUYE: revoque grueso de base, sellado o impermeabilización de la piedra, tomado de juntas ni piezas de remate.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.060Z",
+      "updatedAt": "2026-12-14T19:06:30.360Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1154,43 +1154,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.75409419,
+          "quantity": 1.95365558,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.6334229,
+          "quantity": 0.70548674,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.12171522,
+          "quantity": 0.11,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01106502,
+          "quantity": 0.01,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 6.63901182,
+          "quantity": 6,
           "ref": "mt-ar-adhesivo-cementicio-impermeable-para-ceramicos-por-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 69.70962407,
+          "quantity": 63,
           "ref": "mt-ar-tejuela-imitacion-ladrillo-comun",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01461745,
+          "quantity": 0.01628046,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1207,8 +1207,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1216,12 +1216,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 62955.99
+          "value": 63784.92
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1229,12 +1229,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 66613.07
+          "value": 67858.07
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1242,12 +1242,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 86644.4
+          "value": 90168.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1255,7 +1255,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 95735.46
+          "value": 100293.68
         }
       ],
       "sources": [
@@ -1267,7 +1267,7 @@
         },
         {
           "code": "10.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -1277,9 +1277,9 @@
       "tags": [
         "revestimientos"
       ],
-      "text": "Revestimiento de tejuelas imitacion ladrillo comun, con tomado de juntas al concreto. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 10.09: el costo de esta partida es el del rubro «Tejuelas refractarias» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 32.799,32 de ejecución y $ 30.156,66 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,974 y las de materiales por 1,107. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Revestimiento de tejuelas imitacion ladrillo comun, con tomado de juntas al concreto. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.321Z",
+      "updatedAt": "2026-12-14T19:06:30.365Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1287,5 +1287,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

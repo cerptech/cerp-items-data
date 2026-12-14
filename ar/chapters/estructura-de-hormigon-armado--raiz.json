@@ -51,8 +51,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -60,12 +60,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 3800898.14
+          "value": 3801838.94
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -73,12 +73,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 3941124.52
+          "value": 3942065.32
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -86,12 +86,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 4775681.29
+          "value": 4776622.09
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -99,7 +99,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 5038978.5
+          "value": 5039919.3
         }
       ],
       "sources": [
@@ -114,9 +114,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Armadura solamente, cortado, doblado, atado y montado sobre encofrado. Análisis de precio unitario. Medida por t. Precio computado desde la descomposición.",
+      "text": "Armadura solamente, cortado, doblado, atado y montado sobre encofrado. Medida por t.",
       "unit": "t",
-      "updatedAt": "2026-11-19T12:06:22.735Z",
+      "updatedAt": "2026-12-14T19:06:29.815Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -174,8 +174,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -183,12 +183,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 30234.14
+          "value": 30403.98
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -196,12 +196,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 32852.93
+          "value": 33022.76
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -209,12 +209,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 48567.04
+          "value": 48736.87
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -222,7 +222,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 53319.47
+          "value": 53489.3
         }
       ],
       "sources": [
@@ -237,9 +237,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Encofrado solamente, medido por la superficie en contacto con el H°. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Encofrado solamente, medido por la superficie en contacto con el H°. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.853Z",
+      "updatedAt": "2026-12-14T19:06:30.032Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -327,8 +327,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -336,12 +336,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 220166.06
+          "value": 220280.49
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -349,12 +349,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 224508.97
+          "value": 224623.39
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -362,12 +362,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 249582.07
+          "value": 249696.49
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -375,7 +375,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 258729.1
+          "value": 258843.53
         }
       ],
       "sources": [
@@ -390,9 +390,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Escalera de H° A°, sin revestir-ancho 0,90 m,tramos rectos. Análisis de precio unitario. Medida por u. Precio computado desde la descomposición.",
+      "text": "Escalera de H° A°, sin revestir-ancho 0,90 m,tramos rectos. Medida por u.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:06:22.858Z",
+      "updatedAt": "2026-12-14T19:06:30.051Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -403,55 +403,55 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 7.85344008,
+          "quantity": 9.37827658,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 10.45288282,
+          "quantity": 12.48243128,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.13236499,
+          "quantity": 1.02,
           "ref": "mt-ar-hormigon-elaborado-h-21-puesto-en-obra",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 69.27409363,
+          "quantity": 62.4,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66609705,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.07022935,
+          "quantity": 3.666339,
           "ref": "mt-ar-tabla-de-pino-de-1x4-pulgadas-de-4-m-para-encofrado",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.99914558,
+          "quantity": 0.9,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.53287764,
+          "quantity": 0.48,
           "ref": "mt-ar-desencofrante-para-madera",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.0918531,
+          "quantity": 0.10968745,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -468,8 +468,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -477,12 +477,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 616423.98
+          "value": 626305
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -490,12 +490,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 643449.15
+          "value": 658577.42
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -503,12 +503,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 801532.02
+          "value": 847353.92
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -516,7 +516,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 855813.46
+          "value": 912174.72
         }
       ],
       "sources": [
@@ -528,7 +528,7 @@
         },
         {
           "code": "03.00",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -538,9 +538,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de h A°-BASES centricas, con encofrado. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.00: el costo de esta partida es el del rubro «Bases H°A° -H21/50kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 239.507,40 de ejecución y $ 376.916,58 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,919 y las de materiales por 1,11. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Estructuras de h A°-BASES centricas, con encofrado. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.296Z",
+      "updatedAt": "2026-12-14T19:06:30.063Z",
       "verification": {
         "findings": [
           "duplicate_candidate-49bcd307e10d8024"
@@ -612,8 +612,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -621,12 +621,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 690201.95
+          "value": 690225.47
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -634,12 +634,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 720189.02
+          "value": 720212.54
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -647,12 +647,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 899955.17
+          "value": 899978.69
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -660,7 +660,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 954595.16
+          "value": 954618.68
         }
       ],
       "sources": [
@@ -675,9 +675,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Base céntrica de hormigón armado, hormigonada contra el terreno sin encofrado, con hormigón preparado en obra y armadura cortada, doblada, atada y colocada, incluidos colado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.2 «Hormigón armado para bases» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 6,5 h de oficial y 14,1 h de ayudante por m³, con 250 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 117,56 kg de hierro promedio y 0,25 kg de alambre negro N.º 14. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (250 kg / 50 = 5 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos. El ítem de la fuente no lista madera de encofrado, igual que esta partida. Las 0,1 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (6,4 h de oficial; 8,37 h de ayudante; 1,02 m³ de hormigón elaborado H-21 puesto en obra; 52 kg de acero de construcción en barras; 0,6 kg de alambre recocido N.º 16 para atado de armaduras; 0,1 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 6,5 h de oficial y 14,1 h de ayudante por m³; hormigón preparado en obra con 5 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 117,56 kg de acero de construcción en barras y 0,25 kg de alambre de atado; 0,1 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: encofrado, excavación ni hormigón de limpieza; hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Base céntrica de hormigón armado, hormigonada contra el terreno sin encofrado, con hormigón preparado en obra y armadura cortada, doblada, atada y colocada, incluidos colado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:33.832Z",
+      "updatedAt": "2026-12-14T19:06:30.070Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -688,67 +688,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 17.04461425,
+          "quantity": 16.78385492,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 19.78742574,
+          "quantity": 19.48470514,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.01973923,
+          "quantity": 6.3,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66885991,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 142.37161037,
+          "quantity": 149,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91102833,
+          "quantity": 2,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.73277051,
+          "quantity": 2.86,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38220567,
+          "quantity": 0.4,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.29387266,
+          "quantity": 0.28937681,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -765,8 +765,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -774,12 +774,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1021537.33
+          "value": 1039174.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -787,12 +787,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1076137.25
+          "value": 1092938.95
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -800,12 +800,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1393199.24
+          "value": 1405150.32
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -813,7 +813,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1505840.38
+          "value": 1516068.21
         }
       ],
       "sources": [
@@ -825,7 +825,7 @@
         },
         {
           "code": "03.01",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -835,9 +835,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Columna de hormigón armado de sección 25x25 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.4 «Hormigón armado para columnas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 17,4 h de oficial y 20,2 h de ayudante por m³, con 315 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 149 kg de hierro promedio, 0,6 kg de alambre negro N.º 14, 2 kg de clavos de punta París de 2 1/2 pulgadas, 2,86 m² de tabla de pino nacional de primera y 0,4 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (315 kg / 50 = 6,3 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de columnas, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar a la sección de 25x25 cm: las columnas de 25x25, 30x30 y 40x40 quedan con la misma descomposición. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,3 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (23,93 h de oficial; 30,99 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 122 kg de acero de construcción en barras; 1,17 kg de alambre recocido N.º 16 para atado de armaduras; 15,6496 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 5,45 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,3 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 17,4 h de oficial y 20,2 h de ayudante por m³; hormigón preparado en obra con 6,3 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 149 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 2,86 m² de tabla de madera de 1 pulgada, 0,4 m de tirante de 2x4 pulgadas y 2 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,3 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.01: el costo de esta partida es el del rubro «Columnas H°A° - H21/90kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 484.662,95 de ejecución y $ 536.874,38 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,98 y las de materiales por 0,956. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Columna de hormigón armado de sección 25x25 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.296Z",
+      "updatedAt": "2026-12-14T19:06:30.072Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -848,67 +848,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 17.0465092,
+          "quantity": 16.78572088,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 19.78962562,
+          "quantity": 19.48687136,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.01973923,
+          "quantity": 6.3,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66885991,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 142.37161037,
+          "quantity": 149,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91102833,
+          "quantity": 2,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.73277051,
+          "quantity": 2.86,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38220567,
+          "quantity": 0.4,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.24492111,
+          "quantity": 0.24117415,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -925,8 +925,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -934,12 +934,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1021537.33
+          "value": 1039174.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -947,12 +947,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1076143.32
+          "value": 1092944.93
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -960,12 +960,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1393240.56
+          "value": 1405191.01
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -973,7 +973,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1505894.22
+          "value": 1516121.23
         }
       ],
       "sources": [
@@ -985,7 +985,7 @@
         },
         {
           "code": "03.01",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -995,9 +995,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Columna de hormigón armado de sección 30x30 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.4 «Hormigón armado para columnas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 17,4 h de oficial y 20,2 h de ayudante por m³, con 315 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 149 kg de hierro promedio, 0,6 kg de alambre negro N.º 14, 2 kg de clavos de punta París de 2 1/2 pulgadas, 2,86 m² de tabla de pino nacional de primera y 0,4 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (315 kg / 50 = 6,3 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de columnas, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar a la sección de 30x30 cm: las columnas de 25x25, 30x30 y 40x40 quedan con la misma descomposición. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,25 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (18,03 h de oficial; 23,94 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 122 kg de acero de construcción en barras; 1,17 kg de alambre recocido N.º 16 para atado de armaduras; 11,4911 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 4 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,25 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 17,4 h de oficial y 20,2 h de ayudante por m³; hormigón preparado en obra con 6,3 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 149 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 2,86 m² de tabla de madera de 1 pulgada, 0,4 m de tirante de 2x4 pulgadas y 2 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,25 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.01: el costo de esta partida es el del rubro «Columnas H°A° - H21/90kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 484.662,95 de ejecución y $ 536.874,38 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,98 y las de materiales por 0,956. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Columna de hormigón armado de sección 30x30 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.296Z",
+      "updatedAt": "2026-12-14T19:06:30.074Z",
       "verification": {
         "findings": [
           "duplicate_candidate-a4991f4e0fe08916"
@@ -1010,67 +1010,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 17.04840456,
+          "quantity": 16.78758725,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 19.79182599,
+          "quantity": 19.48903807,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.01973923,
+          "quantity": 6.3,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66885991,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 142.37161037,
+          "quantity": 149,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.5733085,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91102833,
+          "quantity": 2,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.73277051,
+          "quantity": 2.86,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38220567,
+          "quantity": 0.4,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.19595867,
+          "quantity": 0.19296077,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1087,8 +1087,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1096,12 +1096,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1021537.33
+          "value": 1039174.34
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1109,12 +1109,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1076149.39
+          "value": 1092950.91
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1122,12 +1122,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1393281.89
+          "value": 1405231.71
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1135,7 +1135,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1505948.08
+          "value": 1516174.26
         }
       ],
       "sources": [
@@ -1147,7 +1147,7 @@
         },
         {
           "code": "03.01",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -1157,9 +1157,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Columna de hormigón armado de sección 40x40 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.4 «Hormigón armado para columnas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 17,4 h de oficial y 20,2 h de ayudante por m³, con 315 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 149 kg de hierro promedio, 0,6 kg de alambre negro N.º 14, 2 kg de clavos de punta París de 2 1/2 pulgadas, 2,86 m² de tabla de pino nacional de primera y 0,4 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (315 kg / 50 = 6,3 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de columnas, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar a la sección de 40x40 cm: las columnas de 25x25, 30x30 y 40x40 quedan con la misma descomposición. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,2 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (14,96 h de oficial; 20,41 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 122 kg de acero de construcción en barras; 1,17 kg de alambre recocido N.º 16 para atado de armaduras; 9,3258 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 3,25 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,2 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 17,4 h de oficial y 20,2 h de ayudante por m³; hormigón preparado en obra con 6,3 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 149 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 2,86 m² de tabla de madera de 1 pulgada, 0,4 m de tirante de 2x4 pulgadas y 2 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,2 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.01: el costo de esta partida es el del rubro «Columnas H°A° - H21/90kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 484.662,95 de ejecución y $ 536.874,38 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,98 y las de materiales por 0,956. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Columna de hormigón armado de sección 40x40 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.297Z",
+      "updatedAt": "2026-12-14T19:06:30.077Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1235,8 +1235,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1244,12 +1244,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 550044.14
+          "value": 550282.65
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1257,12 +1257,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 572190.77
+          "value": 572429.28
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1270,12 +1270,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 703834.27
+          "value": 704072.78
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1283,7 +1283,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 745625.97
+          "value": 745864.48
         }
       ],
       "sources": [
@@ -1298,9 +1298,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de h A°-PLATEAS. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras de h A°-PLATEAS. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.878Z",
+      "updatedAt": "2026-12-14T19:06:30.083Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1376,8 +1376,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1385,12 +1385,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 93045.39
+          "value": 93093.47
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1398,12 +1398,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 97462.8
+          "value": 97510.88
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1411,12 +1411,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 123722.88
+          "value": 123770.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1424,7 +1424,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 132055.93
+          "value": 132104.01
         }
       ],
       "sources": [
@@ -1439,9 +1439,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de h A°-PLATEAS, espesor 20 cm. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Estructuras de h A°-PLATEAS, espesor 20 cm. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:22.876Z",
+      "updatedAt": "2026-12-14T19:06:30.079Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1529,8 +1529,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1538,12 +1538,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 896258.56
+          "value": 901157.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1551,12 +1551,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 932529.79
+          "value": 937429.19
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1564,12 +1564,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1144402.62
+          "value": 1149302.02
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1577,7 +1577,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1217633.17
+          "value": 1222532.57
         }
       ],
       "sources": [
@@ -1592,9 +1592,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de H° A°-TABIQUE de baranda, alto 1 m-espesor 7 cm. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras de H° A°-TABIQUE de baranda, alto 1 m-espesor 7 cm. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.879Z",
+      "updatedAt": "2026-12-14T19:06:30.085Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1682,8 +1682,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1691,12 +1691,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 844540.36
+          "value": 846016.52
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1704,12 +1704,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 880811.59
+          "value": 882287.75
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1717,12 +1717,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1092684.42
+          "value": 1094160.58
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1730,7 +1730,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1165914.97
+          "value": 1167391.13
         }
       ],
       "sources": [
@@ -1745,9 +1745,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de H° A°-TABIQUE, espesor 12 cm-encofrado un solo lado. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras de H° A°-TABIQUE, espesor 12 cm-encofrado un solo lado. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.880Z",
+      "updatedAt": "2026-12-14T19:06:30.087Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1823,8 +1823,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1832,12 +1832,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1719486.65
+          "value": 1725267.06
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1845,12 +1845,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1827808.96
+          "value": 1833589.37
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1858,12 +1858,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 2466510.99
+          "value": 2472291.4
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1871,7 +1871,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 2677572.22
+          "value": 2683352.63
         }
       ],
       "sources": [
@@ -1886,9 +1886,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras de H° A°-TENSORES. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras de H° A°-TENSORES. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.881Z",
+      "updatedAt": "2026-12-14T19:06:30.089Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1899,67 +1899,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 30.82024418,
+          "quantity": 32.60101198,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 17.55704312,
+          "quantity": 18.57147431,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.34472703,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.61400584,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 179.08503715,
+          "quantity": 175,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.85960818,
+          "quantity": 0.84,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.5350146,
+          "quantity": 1.5,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.29804089,
+          "quantity": 4.2,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.23854678,
+          "quantity": 0.25232981,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1976,8 +1976,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1985,12 +1985,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1306410.47
+          "value": 1329430.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1998,12 +1998,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1379655.49
+          "value": 1406908.02
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2011,12 +2011,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1789333.08
+          "value": 1840256.44
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2024,7 +2024,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1960525.64
+          "value": 2021340.35
         }
       ],
       "sources": [
@@ -2036,7 +2036,7 @@
         },
         {
           "code": "03.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -2046,9 +2046,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Viga resistente de hormigón armado de sección 20x50 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.6 «Hormigón armado para vigas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 32,3 h de oficial y 18,4 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 175 kg de hierro promedio, 0,84 kg de alambre negro N.º 14, 1,5 kg de clavos de punta París de 2 1/2 pulgadas, 4,2 m² de tabla de pino nacional de primera y 0,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de vigas resistentes, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar a la sección de 20x50 cm: las vigas de 20x50 y 30x90 quedan con la misma descomposición. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,25 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (14,11 h de oficial; 22,84 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 135,2 kg de acero de construcción en barras; 1,3 kg de alambre recocido N.º 16 para atado de armaduras; 10,3346 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 3,6 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,25 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 32,3 h de oficial y 18,4 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 175 kg de acero de construcción en barras y 0,84 kg de alambre de atado; 4,2 m² de tabla de madera de 1 pulgada, 0,7 m de tirante de 2x4 pulgadas y 1,5 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,25 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.09: el costo de esta partida es el del rubro «Vigas H°A° - H21/120kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 654.443,83 de ejecución y $ 651.966,63 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,954 y las de materiales por 1,023. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Viga resistente de hormigón armado de sección 20x50 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.298Z",
+      "updatedAt": "2026-12-14T19:06:30.091Z",
       "verification": {
         "findings": [
           "duplicate_candidate-701bb6792579c1da"
@@ -2061,67 +2061,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 30.82518796,
+          "quantity": 32.60624141,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 17.5598594,
+          "quantity": 18.57445331,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.34472703,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.61400584,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 179.08503715,
+          "quantity": 175,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.85960818,
+          "quantity": 0.84,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.5350146,
+          "quantity": 1.5,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.29804089,
+          "quantity": 4.2,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.71634015,
+          "quantity": 0.7,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.14315103,
+          "quantity": 0.15142217,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -2138,8 +2138,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2147,12 +2147,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1306410.47
+          "value": 1329430.96
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2160,12 +2160,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1379667.24
+          "value": 1406920.45
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2173,12 +2173,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1789410.55
+          "value": 1840338.38
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2186,7 +2186,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1960630.56
+          "value": 2021451.34
         }
       ],
       "sources": [
@@ -2198,7 +2198,7 @@
         },
         {
           "code": "03.09",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -2208,9 +2208,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Viga resistente de hormigón armado de sección 30x90 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.6 «Hormigón armado para vigas resistentes» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 32,3 h de oficial y 18,4 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 175 kg de hierro promedio, 0,84 kg de alambre negro N.º 14, 1,5 kg de clavos de punta París de 2 1/2 pulgadas, 4,2 m² de tabla de pino nacional de primera y 0,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis de vigas resistentes, sin declarar la sección de referencia, de modo que sus horas y consumos se aplican sin escalar a la sección de 30x90 cm: las vigas de 20x50 y 30x90 quedan con la misma descomposición. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,15 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (10,52 h de oficial; 18,89 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 135,2 kg de acero de construcción en barras; 1,3 kg de alambre recocido N.º 16 para atado de armaduras; 6,6929 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 2,33 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,15 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 32,3 h de oficial y 18,4 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 175 kg de acero de construcción en barras y 0,84 kg de alambre de atado; 4,2 m² de tabla de madera de 1 pulgada, 0,7 m de tirante de 2x4 pulgadas y 1,5 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,15 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.09: el costo de esta partida es el del rubro «Vigas H°A° - H21/120kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 654.443,83 de ejecución y $ 651.966,63 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,954 y las de materiales por 1,023. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Viga resistente de hormigón armado de sección 30x90 cm, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.298Z",
+      "updatedAt": "2026-12-14T19:06:30.097Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2292,8 +2292,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2301,12 +2301,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1018961.41
+          "value": 1019008.45
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2314,12 +2314,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1065167.56
+          "value": 1065214.6
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2327,12 +2327,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1324087.76
+          "value": 1324134.8
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2340,7 +2340,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1431470.55
+          "value": 1431517.59
         }
       ],
       "sources": [
@@ -2355,9 +2355,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Viga de fundación de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado lateral de tablas de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.3 «Hormigón armado para vigas de fundación» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 19,2 h de oficial y 11,35 h de ayudante por m³, con 300 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 175 kg de hierro promedio, 0,5 kg de alambre negro N.º 14, 1 kg de clavos de punta París de 2 1/2 pulgadas y 2,1 m² de tabla de pino nacional de primera. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (300 kg / 50 = 6 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m². La fuente no declara la sección de referencia de la viga, de modo que sus horas y consumos se aplican sin escalar; el ítem de la fuente no lleva tirantes. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,1 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (13,13 h de oficial; 20,13 h de ayudante; 1,02 m³ de hormigón elaborado H-21 puesto en obra; 156 kg de acero de construcción en barras; 1,56 kg de alambre recocido N.º 16 para atado de armaduras; 4,2323 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 2,33 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 0,1 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 19,2 h de oficial y 11,35 h de ayudante por m³; hormigón preparado en obra con 6 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 175 kg de acero de construcción en barras y 0,5 kg de alambre de atado; 2,1 m² de tabla de madera de 1 pulgada y 1 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,1 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: excavación ni hormigón de limpieza; hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Viga de fundación de hormigón armado, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado lateral de tablas de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.888Z",
+      "updatedAt": "2026-12-14T19:06:30.101Z",
       "verification": {
         "findings": [
           "cloned_labor_block-7bcb519b1a6ae026"
@@ -2435,8 +2435,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2444,12 +2444,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 727122.69
+          "value": 728012.56
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2457,12 +2457,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 759219.36
+          "value": 760109.23
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2470,12 +2470,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 949520.83
+          "value": 950410.7
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2483,7 +2483,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1010713.3
+          "value": 1011603.16
         }
       ],
       "sources": [
@@ -2498,9 +2498,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-BASES-DADOS para asiento maquinas. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-BASES-DADOS para asiento maquinas. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.890Z",
+      "updatedAt": "2026-12-14T19:06:30.103Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2594,8 +2594,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2603,12 +2603,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1323034.28
+          "value": 1324104.19
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2616,12 +2616,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1393079.66
+          "value": 1394149.57
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2629,12 +2629,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1799511.29
+          "value": 1800581.19
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2642,7 +2642,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1944430.25
+          "value": 1945500.16
         }
       ],
       "sources": [
@@ -2657,9 +2657,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-COLUMNA 30x30-a la vista. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-COLUMNA 30x30-a la vista. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.896Z",
+      "updatedAt": "2026-12-14T19:06:30.105Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2747,8 +2747,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2756,12 +2756,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1342110.32
+          "value": 1342152.65
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2769,12 +2769,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1436071.56
+          "value": 1436113.89
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2782,12 +2782,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1960709.38
+          "value": 1960751.71
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2795,7 +2795,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 2181489.44
+          "value": 2181531.77
         }
       ],
       "sources": [
@@ -2810,9 +2810,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Gradería de hormigón armado con escalones de 20x40 cm sobre losa de 12 cm de espesor, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.9 «Hormigón armado para escaleras» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 40 h de oficial y 22 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 121,6 kg de hierro promedio, 0,45 kg de alambre negro N.º 14, 1,7 kg de clavos de punta París de 2 1/2 pulgadas, 3,43 m² de tabla de pino nacional de primera y 1,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). Se toma el ítem de escaleras porque la gradería, una losa de 12 cm con escalones moldeados de 20x40 cm, se ejecuta como una escalera de hormigón armado; la fuente no declara la geometría de referencia, de modo que sus horas y consumos se aplican sin escalar. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,08 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (14,99 h de oficial; 18,1 h de ayudante; 1,02 m³ de hormigón elaborado H-21 puesto en obra; 68 kg de acero de construcción en barras; 0,65 kg de alambre recocido N.º 16 para atado de armaduras; 5,0197 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 1,74 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,08 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 40 h de oficial y 22 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 121,6 kg de acero de construcción en barras y 0,45 kg de alambre de atado; 3,43 m² de tabla de madera de 1 pulgada, 1,7 m de tirante de 2x4 pulgadas y 1,7 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,08 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Gradería de hormigón armado con escalones de 20x40 cm sobre losa de 12 cm de espesor, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas y tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.897Z",
+      "updatedAt": "2026-12-14T19:06:30.111Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2906,8 +2906,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2915,12 +2915,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 845873.46
+          "value": 846678.01
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2928,12 +2928,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 882870.67
+          "value": 883675.22
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2941,12 +2941,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1108517.67
+          "value": 1109322.22
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -2954,7 +2954,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1170983.35
+          "value": 1171787.89
         }
       ],
       "sources": [
@@ -2969,9 +2969,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-LOSA maciza-a la vista, espesor 10 cm. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-LOSA maciza-a la vista, espesor 10 cm. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.898Z",
+      "updatedAt": "2026-12-14T19:06:30.113Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -2982,67 +2982,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 18.50995439,
+          "quantity": 21.0652653,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 17.45498289,
+          "quantity": 19.86465433,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.99195533,
+          "quantity": 6.2,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.67664084,
+          "quantity": 0.6,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.78941431,
+          "quantity": 0.7,
           "ref": "mt-ar-ripio-1-a-3-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 90.2187785,
+          "quantity": 80,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.67664084,
+          "quantity": 0.6,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.12773473,
+          "quantity": 1,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 3.86813013,
+          "quantity": 3.43,
           "ref": "mt-ar-tabla-de-madera-de-1-pulgada",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.91714904,
+          "quantity": 1.7,
           "ref": "mt-ar-tirante-de-2x4-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.191813,
+          "quantity": 0.2182929,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -3059,8 +3059,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3068,12 +3068,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 926661.3
+          "value": 941670.83
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3081,12 +3081,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 980314.57
+          "value": 1002730.97
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3094,12 +3094,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1288413.82
+          "value": 1353363.52
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3107,7 +3107,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1403548.03
+          "value": 1484392.08
         }
       ],
       "sources": [
@@ -3119,7 +3119,7 @@
         },
         {
           "code": "03.06",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -3129,9 +3129,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Losa maciza de hormigón armado de 10 cm de espesor, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas sobre tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 3.7 «Hormigón armado para losa maciza» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 19,3 h de oficial y 18,2 h de ayudante por m³, con 310 kg de cemento portland, 0,6 m³ de arena mediana lavada, 0,7 m³ de ripio zarandeado 1/3, 80 kg de hierro promedio, 0,6 kg de alambre negro N.º 14, 1 kg de clavos de punta París de 2 1/2 pulgadas, 3,43 m² de tabla de pino nacional de primera y 1,7 m de tirante de pino de 3x3 pulgadas sin cepillar. Adaptaciones: la fuente prepara el hormigón en obra con cemento, arena y ripio, y sus horas corresponden a ese hormigón preparado en obra, por eso la partida deja de usar hormigón elaborado H-21 de planta y toma la dosificación de la fuente. Equivalencias: el cemento se carga en bolsas de 50 kg (310 kg / 50 = 6,2 bolsas); la arena mediana lavada y el ripio zarandeado 1/3 se cargan con la arena mediana y el ripio 1 a 3 a granel del banco, en la misma cantidad; el hierro promedio se carga como acero de construcción en barras, por kilogramo, sin agregar desperdicio porque la fuente no lo da; el alambre negro N.º 14 se carga con el alambre recocido N.º 16 para atado de armaduras del banco, que es otro calibre, con los mismos kilogramos; los clavos de punta París de 2 1/2 pulgadas se cargan con los de 2 pulgadas del banco, que es otra medida y se cotiza por kilogramo, con los mismos kilogramos; la tabla de pino en m² se carga con la tabla de madera de 1 pulgada del banco, también en m²; el tirante de 3x3 pulgadas, que el banco no tiene, se carga con el tirante de 2x4 pulgadas, con el mismo largo y una sección un 11 % menor (8 contra 9 pulgadas cuadradas). La fuente da un solo análisis por m³ de losa maciza, sin declarar el espesor de referencia, de modo que sus horas y consumos por m³ se aplican sin escalar al espesor de 10 cm. La madera se carga como en la fuente, que no declara cuántas veces se reutiliza: si se reutiliza o se usan puntales metálicos, descontarla. Como el ítem de la fuente lleva madera de encofrado, sus horas incluyen previsiblemente el armado y desarme del encofrado: si además se computa una partida de encofrado aparte, esa mano de obra puede quedar contada dos veces. Las 0,2 h de equipos y herramientas menores se conservan de la versión anterior: la fuente no trae esa línea y no tiene fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (4,7 h de oficial; 18,27 h de ayudante; 1,01 m³ de hormigón elaborado H-21 puesto en obra; 52 kg de acero de construcción en barras; 0,5 kg de alambre recocido N.º 16 para atado de armaduras; 8,6122 u de tabla de pino de 1x4 pulgadas de 4 m para encofrado; 3 kg de clavos de punta París de 2 pulgadas; 0,48 l de desencofrante para madera; 153 kg de corte y doblado de hierro; 12 m de tirante de 1x1 pulgada con chanfle; 0,2 h de equipos y herramientas menores), que no tenían una fuente que se pudiera cotejar; de esa versión se conserva solo la línea de equipos y herramientas menores. INCLUYE: 19,3 h de oficial y 18,2 h de ayudante por m³; hormigón preparado en obra con 6,2 bolsas de cemento portland de 50 kg, 0,6 m³ de arena mediana y 0,7 m³ de ripio 1 a 3; 80 kg de acero de construcción en barras y 0,6 kg de alambre de atado; 3,43 m² de tabla de madera de 1 pulgada, 1,7 m de tirante de 2x4 pulgadas y 1 kg de clavos de punta París de 2 pulgadas para el encofrado; 0,2 h de equipos y herramientas menores, que no tienen fuente declarada. NO INCLUYE: hormigón elaborado de planta, alquiler de hormigonera y de vibrador, desencofrante, separadores ni corte y doblado del hierro en taller, que la fuente no lista. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.06: el costo de esta partida es el del rubro «Losa HºAº macizas H21/60kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 477.137,52 de ejecución y $ 449.523,77 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,959 y las de materiales por 1,128. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Losa maciza de hormigón armado de 10 cm de espesor, con hormigón preparado en obra, armadura cortada, doblada, atada y colocada, y encofrado de tablas sobre tirantes de madera, incluidos colado, desencofrado y curado. Medida por metro cúbico de volumen neto de la pieza terminada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.299Z",
+      "updatedAt": "2026-12-14T19:06:30.117Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3225,8 +3225,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3234,12 +3234,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1185166.15
+          "value": 1186430.02
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3247,12 +3247,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1253176.25
+          "value": 1254440.11
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3260,12 +3260,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1644649.13
+          "value": 1645912.99
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3273,7 +3273,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1789397.4
+          "value": 1790661.26
         }
       ],
       "sources": [
@@ -3288,9 +3288,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-TABIQUE a la vista ambos lados, espesor 12 cm. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-TABIQUE a la vista ambos lados, espesor 12 cm. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.900Z",
+      "updatedAt": "2026-12-14T19:06:30.125Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3301,67 +3301,67 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 23.90233952,
+          "quantity": 20.82403916,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 28.90927936,
+          "quantity": 25.18615239,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.8270051,
+          "quantity": 1.02,
           "ref": "mt-ar-hormigon-elaborado-h-21-puesto-en-obra",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 51.07972693,
+          "quantity": 63,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.51079727,
+          "quantity": 0.63,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 11.65110653,
+          "quantity": 14.370079,
           "ref": "mt-ar-tabla-de-pino-de-1x4-pulgadas-de-4-m-para-encofrado",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.05394658,
+          "quantity": 5,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38917887,
+          "quantity": 0.48,
           "ref": "mt-ar-desencofrante-para-madera",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 124.0507654,
+          "quantity": 153,
           "ref": "mt-ar-corte-y-doblado-de-hierro",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 9.7294718,
+          "quantity": 12,
           "ref": "mt-ar-tirante-de-1x1-pulgada-con-chanfle",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.40928664,
+          "quantity": 0.35657601,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -3378,8 +3378,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3387,12 +3387,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1144526.03
+          "value": 1163260.93
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3400,12 +3400,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1222716.65
+          "value": 1231381.65
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3413,12 +3413,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1677767.11
+          "value": 1627827.72
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3426,7 +3426,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1837797.27
+          "value": 1767248.14
         }
       ],
       "sources": [
@@ -3438,7 +3438,7 @@
         },
         {
           "code": "03.07",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -3448,9 +3448,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-TABIQUE, espesor 12 cm-encofrado ambos lados. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.07: el costo de esta partida es el del rubro «Tabiques H°A° - H21/70kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 693.772,84 de ejecución y $ 450.753,18 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,364 y las de materiales por 0,811. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Estructuras H° A°-TABIQUE, espesor 12 cm-encofrado ambos lados. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.300Z",
+      "updatedAt": "2026-12-14T19:06:30.128Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3538,8 +3538,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3547,12 +3547,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1672507.93
+          "value": 1679133.88
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3560,12 +3560,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1779327.26
+          "value": 1785953.21
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3573,12 +3573,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 2390251.7
+          "value": 2396877.65
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3586,7 +3586,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 2622651.38
+          "value": 2629277.33
         }
       ],
       "sources": [
@@ -3601,9 +3601,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-TANQUE circular, espesor de pared 10 cm. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-TANQUE circular, espesor de pared 10 cm. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.903Z",
+      "updatedAt": "2026-12-14T19:06:30.130Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3614,55 +3614,55 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 28.89110308,
+          "quantity": 31.65517297,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 28.38794907,
+          "quantity": 31.10388121,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.14082566,
+          "quantity": 1.01,
           "ref": "mt-ar-hormigon-elaborado-h-21-puesto-en-obra",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 82.22981023,
+          "quantity": 72.8,
           "ref": "mt-ar-acero-de-construccion-en-barras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.79067125,
+          "quantity": 0.7,
           "ref": "mt-ar-alambre-recocido-n-16-para-atado-de-armaduras",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 19.45549403,
+          "quantity": 17.22441,
           "ref": "mt-ar-tabla-de-pino-de-1x4-pulgadas-de-4-m-para-encofrado",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 6.77718216,
+          "quantity": 6,
           "ref": "mt-ar-clavos-de-punta-paris-de-2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.54217457,
+          "quantity": 0.48,
           "ref": "mt-ar-desencofrante-para-madera",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.3522078,
+          "quantity": 0.38590423,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -3679,8 +3679,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3688,12 +3688,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1241603.47
+          "value": 1262274.76
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3701,12 +3701,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1326946.8
+          "value": 1355783.06
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3714,12 +3714,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1818109.19
+          "value": 1893935.93
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3727,7 +3727,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1999853.95
+          "value": 2093068.59
         }
       ],
       "sources": [
@@ -3739,7 +3739,7 @@
         },
         {
           "code": "03.08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -3749,9 +3749,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-TANQUE rectangular, espesor de pared 12 cm. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 03.08: el costo de esta partida es el del rubro «Tanques H°A° - H21/120kg» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 758.700,02 de ejecución y $ 482.903,45 de materiales por m3, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,006 y las de materiales por 1,13. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Estructuras H° A°-TANQUE rectangular, espesor de pared 12 cm. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:37:28.300Z",
+      "updatedAt": "2026-12-14T19:06:30.131Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3845,8 +3845,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3854,12 +3854,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1274698.01
+          "value": 1275780.15
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3867,12 +3867,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1336369.08
+          "value": 1337451.21
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3880,12 +3880,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1697646.22
+          "value": 1698728.36
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3893,7 +3893,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 1820830.32
+          "value": 1821912.46
         }
       ],
       "sources": [
@@ -3908,9 +3908,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Estructuras H° A°-VIGA 20x50-a la vista. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Estructuras H° A°-VIGA 20x50-a la vista. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.906Z",
+      "updatedAt": "2026-12-14T19:06:30.133Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -3962,8 +3962,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3975,8 +3975,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -3988,8 +3988,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4001,8 +4001,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4025,9 +4025,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Hormigón elaborado en obra-tipo h-21, en hormigonera de 350 lts. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Hormigón elaborado en obra-tipo h-21, en hormigonera de 350 lts. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.944Z",
+      "updatedAt": "2026-12-14T19:06:30.189Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -4073,8 +4073,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4086,8 +4086,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4099,8 +4099,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4112,8 +4112,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -4136,9 +4136,9 @@
       "tags": [
         "estructura de hormigón armado"
       ],
-      "text": "Hormigón elaborado puesto sobre encofrado, traslado y llenado, traslado manual con carros. Análisis de precio unitario. Medida por m3. Precio computado desde la descomposición.",
+      "text": "Hormigón elaborado puesto sobre encofrado, traslado y llenado, traslado manual con carros. Medida por m3.",
       "unit": "m3",
-      "updatedAt": "2026-11-19T12:06:22.946Z",
+      "updatedAt": "2026-12-14T19:06:30.190Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -4146,5 +4146,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

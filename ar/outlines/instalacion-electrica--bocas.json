@@ -2,33 +2,33 @@
   "key": "instalacion-electrica--bocas",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-boca-de-iluminacion-completa",
       "m": 7,
-      "p": 149204.62,
+      "p": 153136.9,
       "s": "Boca de iluminación completa",
       "u": "u"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-boca-de-tomacorriente-de-uso-especial",
       "m": 6,
-      "p": 71993.28,
+      "p": 73641.48,
       "s": "Boca de tomacorriente de uso especial",
       "u": "u"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-boca-de-tomacorriente-doble-de-uso-general",
       "m": 6,
-      "p": 132792.13,
+      "p": 136291.85,
       "s": "Boca de tomacorriente doble de uso general",
       "u": "u"
     }
   ],
   "title": "Instalación eléctrica > Bocas",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

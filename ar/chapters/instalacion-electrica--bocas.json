@@ -10,43 +10,43 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 2.23020434,
+          "quantity": 2.26817337,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.2351901,
+          "quantity": 1.2562191,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 12.20251049,
+          "quantity": 12.30199653,
           "ref": "mt-ar-cano-corrugado-semipesado-de-3-4-pulgada-en-barra-de-3-m",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.0846676,
+          "quantity": 1.0935108,
           "ref": "mt-ar-cable-unipolar-de-1-5-mm2-en-rollo-de-100-m",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.51944833,
+          "quantity": 4.55629501,
           "ref": "mt-ar-caja-rectangular-de-chapa-de-10x5-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.51944833,
+          "quantity": 4.55629501,
           "ref": "mt-ar-caja-octogonal-chica-de-chapa",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 4.51944833,
+          "quantity": 4.55629501,
           "ref": "mt-ar-llave-de-un-punto-con-bastidor-y-tapa",
           "role": "material"
         }
@@ -64,8 +64,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -73,12 +73,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 149204.62
+          "value": 153136.9
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -86,12 +86,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 154455.43
+          "value": 158477.11
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -99,12 +99,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 183783.7
+          "value": 188304.68
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -112,7 +112,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 196108.61
+          "value": 200839.42
         }
       ],
       "sources": [
@@ -130,7 +130,7 @@
         },
         {
           "code": "16.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -143,9 +143,9 @@
         "eléctrica",
         "punto de luz"
       ],
-      "text": "Boca de iluminación embutida completa, con caño corrugado semipesado, cajas, conductores unipolares desde el tablero seccional, llave de un punto con bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. La boca es la unidad atómica del presupuesto eléctrico argentino: según la definición de la AEA 90364-7-770, es el punto de un circuito terminal donde se conecta el aparato utilizador. La partida es \"llave en mano\" por punto e incluye el prorrateo de cañería, cajas y conductores desde el tablero, más el mecanismo. NO incluye el artefacto de iluminación, que se computa aparte. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimientos adaptados de BCCA wi-punto-de-luz-conmutado-empotrado: rendimiento de mano de obra adaptado del punto de luz conmutado empotrado de la BCCA 2024-01 (0,65 h de oficial 1ª electricista + 0,36 h de cuadrilla de albañilería), reasignado a las categorías del CCT 76/75 Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 16.02: el costo de esta partida es el del rubro «Boca de electricidad» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 46.908,78 de ejecución y $ 102.295,86 de materiales por u, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 3,431 y las de materiales por 4,519. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Boca de iluminación embutida completa, con caño corrugado semipesado, cajas, conductores unipolares desde el tablero seccional, llave de un punto con bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. La boca es la unidad atómica del presupuesto eléctrico argentino: según la definición de la AEA 90364-7-770, es el punto de un circuito terminal donde se conecta el aparato utilizador. La partida es \"llave en mano\" por punto e incluye el prorrateo de cañería, cajas y conductores desde el tablero, más el mecanismo. NO incluye el artefacto de iluminación, que se computa aparte. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:37:28.268Z",
+      "updatedAt": "2026-12-14T19:06:29.824Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -204,8 +204,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -213,12 +213,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 71993.28
+          "value": 73641.48
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -226,12 +226,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 73737.57
+          "value": 75385.77
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -239,12 +239,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 83462.28
+          "value": 85110.48
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -252,7 +252,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 87579.63
+          "value": 89227.83
         }
       ],
       "sources": [
@@ -276,9 +276,9 @@
         "tue",
         "uso especial"
       ],
-      "text": "Boca de tomacorriente de uso especial (TUE) embutida para aire acondicionado o termotanque, con caño corrugado semipesado, cajas, conductores unipolares de 4 mm2 desde el tablero seccional, tomacorriente con toma de tierra, bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimientos adaptados de BCCA wi-punto-de-luz-conmutado-empotrado: rendimiento de mano de obra adaptado del punto de luz conmutado empotrado de la BCCA 2024-01, con incremento por mayor sección de conductor",
+      "text": "Boca de tomacorriente de uso especial (TUE) embutida para aire acondicionado o termotanque, con caño corrugado semipesado, cajas, conductores unipolares de 4 mm2 desde el tablero seccional, tomacorriente con toma de tierra, bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:06:22.743Z",
+      "updatedAt": "2026-12-14T19:06:29.826Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -289,37 +289,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.98488166,
+          "quantity": 2.01867449,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 1.09931908,
+          "quantity": 1.11803511,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 6.54844763,
+          "quantity": 6.74904706,
           "ref": "mt-ar-cano-corrugado-semipesado-de-3-4-pulgada-en-barra-de-3-m",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.65484476,
+          "quantity": 0.6749047,
           "ref": "mt-ar-cable-unipolar-de-2-5-mm2-en-rollo-de-100-m",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.42535098,
+          "quantity": 2.49964707,
           "ref": "mt-ar-caja-rectangular-de-chapa-de-10x5-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 2.42535098,
+          "quantity": 2.49964707,
           "ref": "mt-ar-tomacorriente-doble-con-toma-de-tierra-bastidor-y-tapa",
           "role": "material"
         }
@@ -337,8 +337,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -346,12 +346,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 132792.13
+          "value": 136291.85
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -359,12 +359,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 137465.35
+          "value": 141044.64
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -372,12 +372,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 163567.51
+          "value": 167591.18
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -385,7 +385,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 174536.67
+          "value": 178747.1
         }
       ],
       "sources": [
@@ -403,7 +403,7 @@
         },
         {
           "code": "16.06",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -416,9 +416,9 @@
         "tug",
         "eléctrica"
       ],
-      "text": "Boca de tomacorriente doble de uso general (TUG) embutida, con caño corrugado semipesado, cajas, conductores unipolares de 2,5 mm2 desde el tablero seccional, tomacorriente doble con toma de tierra, bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. Máximo 15 bocas por circuito según AEA 90364-7-770. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimientos adaptados de BCCA wi-punto-de-luz-conmutado-empotrado: rendimiento de mano de obra adaptado del punto de luz conmutado empotrado de la BCCA 2024-01, reasignado a las categorías del CCT 76/75 Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 16.06: el costo de esta partida es el del rubro «Toma de electricidad» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 41.748,81 de ejecución y $ 91.043,31 de materiales por u, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 3,054 y las de materiales por 2,425. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Boca de tomacorriente doble de uso general (TUG) embutida, con caño corrugado semipesado, cajas, conductores unipolares de 2,5 mm2 desde el tablero seccional, tomacorriente doble con toma de tierra, bastidor y tapa, incluidos canaleteado, amure y ensayo. Medida por unidad ejecutada. Máximo 15 bocas por circuito según AEA 90364-7-770. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado.",
       "unit": "u",
-      "updatedAt": "2026-11-19T12:37:28.268Z",
+      "updatedAt": "2026-12-14T19:06:29.830Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -426,5 +426,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

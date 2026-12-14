@@ -2,42 +2,42 @@
   "key": "estructura-de-hormigon-armado--estructura-resistente",
   "rows": [
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-columna-de-hormigon-armado",
       "m": 10,
-      "p": 1021537.33,
+      "p": 1039174.34,
       "s": "Columna de hormigón armado",
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-encadenado-horizontal-de-hormigon-armado",
       "m": 10,
-      "p": 916269.5,
+      "p": 931680.78,
       "s": "Encadenado horizontal de hormigón armado",
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-losa-maciza-de-hormigon-armado",
       "m": 10,
-      "p": 926661.3,
+      "p": 941670.83,
       "s": "Losa maciza de hormigón armado",
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-viga-resistente-de-hormigon-armado",
       "m": 10,
-      "p": 1306410.47,
+      "p": 1329430.96,
       "s": "Viga resistente de hormigón armado",
       "u": "m3"
     }
   ],
   "title": "Estructura de hormigón armado > Estructura resistente",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

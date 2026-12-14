@@ -10,37 +10,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.40155183,
+          "quantity": 1.50297959,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.72338159,
+          "quantity": 0.7757314,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.13923915,
+          "quantity": 0.097,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.17799644,
+          "quantity": 0.124,
           "ref": "mt-ar-cal-hidratada-en-bolsa-de-25-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.04306365,
+          "quantity": 0.03,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01866092,
+          "quantity": 0.013,
           "ref": "mt-ar-hidrofugo-inorganico-en-bidon-de-10-l",
           "role": "material"
         }
@@ -58,8 +58,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -67,12 +67,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 33818
+          "value": 34393.69
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -80,12 +80,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 37043.9
+          "value": 37853.05
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -93,12 +93,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 55000.29
+          "value": 57108.91
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -106,7 +106,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 62651.53
+          "value": 65313.85
         }
       ],
       "sources": [
@@ -118,7 +118,7 @@
         },
         {
           "code": "07.03",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -131,9 +131,9 @@
         "impermeable",
         "jaharro"
       ],
-      "text": "Revoque exterior completo sobre paramento de mampostería, compuesto por azotado hidrófugo, revoque grueso (jaharro) y revoque fino a la cal. Medido por metro cuadrado de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 5.1 «Revoque completo terminado a la cal para exteriores» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 1,55 h de oficial y 0,80 h de ayudante por m², con 4,85 kg de cemento portland, 3,1 kg de cal hidratada, 0,03 m³ de arena mediana lavada y 0,13 l de hidrófugo. Conversiones a las presentaciones del banco: cemento 4,85 kg / 50 = 0,097 bolsa; cal hidratada 3,1 kg / 25 = 0,124 bolsa; hidrófugo 0,13 l / 10 l = 0,013 bidón. La fuente no declara los dosajes de sus mezclas; se toman sus consumos. CORRECCIÓN (noviembre 2026): la cita pasa de la edición julio 2025 a la de octubre 2026, y los consumos se igualan al ítem citado. Las horas ya coincidían (1,55 h de oficial y 0,80 h de ayudante). Los materiales no eran los del ítem: la partida tenía 0,8 bolsa de cal hidratada (20 kg por m², contra 3,1 kg del ítem), 0,25 bolsa de cemento (12,5 kg, contra 4,85 kg), 0,03 m³ de arena fina (el ítem lleva arena mediana) y 0,012 bidón de hidrófugo (0,12 l, contra 0,13 l). Quedan 0,124 bolsa de cal hidratada, 0,097 bolsa de cemento, 0,03 m³ de arena mediana y 0,013 bidón de hidrófugo. INCLUYE: la mano de obra del azotado hidrófugo, el revoque grueso y el revoque fino; cemento, cal hidratada, arena mediana e hidrófugo. NO INCLUYE: agua de amasado, equipos y herramientas menores, andamios ni medios de elevación, ni buñas, guardacantos o cantoneras. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 07.03: el costo de esta partida es el del rubro «Exterior a la cal común completo» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 28.836,54 de ejecución y $ 4.981,46 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,904 y las de materiales por 1,435. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Revoque exterior completo sobre paramento de mampostería, compuesto por azotado hidrófugo, revoque grueso (jaharro) y revoque fino a la cal. Medido por metro cuadrado de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Las horas ya coincidían (1,50 h de oficial y 0,78 h de ayudante). INCLUYE: la mano de obra del azotado hidrófugo, el revoque grueso y el revoque fino; cemento, cal hidratada, arena mediana e hidrófugo. NO INCLUYE: agua de amasado, equipos y herramientas menores, andamios ni medios de elevación, ni buñas, guardacantos o cantoneras.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.321Z",
+      "updatedAt": "2026-12-14T19:06:30.369Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -141,5 +141,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

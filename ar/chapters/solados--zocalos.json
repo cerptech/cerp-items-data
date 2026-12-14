@@ -10,31 +10,31 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.1898578,
+          "quantity": 0.19308732,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.12657187,
+          "quantity": 0.12872488,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.29111927,
+          "quantity": 0.29264068,
           "ref": "mt-ar-ceramico-esmaltado-para-piso-51x51-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.03519897,
+          "quantity": 0.03538292,
           "ref": "mt-ar-adhesivo-impermeable-para-ceramicos-en-bolsa-de-30-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.66163471,
+          "quantity": 0.66509247,
           "ref": "mt-ar-pastina-para-juntas",
           "role": "material"
         }
@@ -53,7 +53,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -61,12 +61,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 10391.19
+          "value": 10495.62
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -74,12 +74,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 10868.14
+          "value": 10980.69
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -87,12 +87,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 13557.21
+          "value": 13715.5
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -100,7 +100,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 14644.62
+          "value": 14821.4
         }
       ],
       "sources": [
@@ -112,7 +112,7 @@
         },
         {
           "code": "12.02",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -124,9 +124,9 @@
         "cerámico",
         "rodapié"
       ],
-      "text": "Zócalo cerámico de 10 cm de alto, cortado en obra de placas de cerámico esmaltado para piso, colocado con adhesivo y con junta tomada con pastina. Medido por metro lineal ejecutado. En Argentina la terminación entre piso y pared se llama \"zócalo\". La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem 7.3 «Zócalo cerámico 10cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,15 h de oficial y 0,10 h de ayudante por metro, con 0,11 m² de cerámico esmaltado de alto tránsito, 0,4 kg de pegamento para cerámico y 0,25 kg de pastina. Adaptación: la fuente arma el zócalo con cerámico de piso en m² (0,11 m² por metro, un 10 % más que los 0,10 m² netos de una tira de 10 cm por 1 m; la fuente no explica ese adicional); se usa el cerámico esmaltado para piso de 51x51 cm del banco porque el de alto tránsito de 45x45 cm no tiene precio. El pegamento se carga como adhesivo impermeable para cerámicos en bolsa de 30 kg (0,4 kg / 30 = 0,0133 bolsa), porque el banco no tiene pegamento común: es otro producto, de prestación superior a la que pide la fuente. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,15 h de oficial y 0,10 h de ayudante, iguales a los de la fuente; 1,03 m de una pieza de zócalo cerámico de 10 cm sin precio en el mercado y 0,015 bolsa de adhesivo, sin pastina), cuyos consumos no tenían una fuente que se pudiera cotejar; las horas ya estaban tomadas de la edición de julio 2025 de la misma fuente. INCLUYE: cerámico esmaltado cortado en tiras de 10 cm, adhesivo, pastina y mano de obra de oficial y ayudante. NO INCLUYE: el piso, revoque o preparación del paramento, ni piezas especiales de esquina. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 12.02: el costo de esta partida es el del rubro «Cerámico Esmaltado» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 4.253,84 de ejecución y $ 6.137,35 de materiales por m, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,266 y las de materiales por 2,647. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Zócalo cerámico de 10 cm de alto, cortado en obra de placas de cerámico esmaltado para piso, colocado con adhesivo y con junta tomada con pastina. Medido por metro lineal ejecutado. En Argentina la terminación entre piso y pared se llama \"zócalo\". La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: cerámico esmaltado cortado en tiras de 10 cm, adhesivo, pastina y mano de obra de oficial y ayudante. NO INCLUYE: el piso, revoque o preparación del paramento, ni piezas especiales de esquina.",
       "unit": "m",
-      "updatedAt": "2026-11-19T12:37:28.329Z",
+      "updatedAt": "2026-12-14T19:06:30.505Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -168,7 +168,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -181,7 +181,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -194,7 +194,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -207,7 +207,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -232,9 +232,9 @@
         "mdf",
         "prepintado"
       ],
-      "text": "Zócalo de MDF prepintado blanco de 7 cm de alto, fijado al paramento con adhesivo y clavado, con cortes a inglete en esquinas. Medido por metro lineal ejecutado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. RENDIMIENTO POR ANALOGÍA, INCORPORADO EN SEPTIEMBRE DE 2026. No existe fuente argentina de descarga libre que publique esta partida con horas por categoría, así que se aplicó el rendimiento de una tarea análoga que sí está cargada en el banco con su fuente declarada: el zócalo de poliestireno expandido de 7 cm, que ya está cargado con rendimiento del APU de Salta. Misma altura, mismo tipo de fijación con adhesivo y clavado, mismos cortes a inglete en los encuentros. El MDF es más rígido y algo más lento de cortar que el poliestireno, de modo que el valor puede quedar levemente corto. La analogía es una decisión de curación de CERP, no un dato de fuente: queda declarada acá para que se pueda revisar y, llegado el caso, revertir.",
+      "text": "Zócalo de MDF prepintado blanco de 7 cm de alto, fijado al paramento con adhesivo y clavado, con cortes a inglete en esquinas. Medido por metro lineal ejecutado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Misma altura, mismo tipo de fijación con adhesivo y clavado, mismos cortes a inglete en los encuentros. El MDF es más rígido y algo más lento de cortar que el poliestireno, de modo que el valor puede quedar levemente corto.",
       "unit": "m",
-      "updatedAt": "2026-11-06T14:19:15.926Z",
+      "updatedAt": "2026-12-14T18:34:03.249Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -276,7 +276,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -289,7 +289,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -302,7 +302,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -315,7 +315,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -341,9 +341,9 @@
         "eps",
         "rodapié"
       ],
-      "text": "Zócalo de poliestireno expandido (EPS) de 7 cm de alto colocado sobre pared terminada, con cortes a inglete en encuentros. Medido por metro lineal ejecutado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Acuñada en agosto de 2026 para reemplazar a la partida de zócalo cerámico de 10 cm en pieza, cuyo material no existe como artículo de catálogo en Argentina. Rendimiento de mano de obra: ítem 7.3 «Zocalo ceramico 10cm» del Análisis de Precios Unitarios del Colegio de Arquitectos de Salta (modelo CAS 3, sistema húmedo, edición octubre 2026, publicación de descarga libre), que asigna 0,15 h de oficial y 0,10 h de ayudante por metro. Adaptación: la fuente es un zócalo cerámico (0,11 m² de cerámico, 0,4 kg de pegamento para cerámico y 0,25 kg de pastina por metro) y esta partida es de EPS, otra especificación de material. Se toman solo las horas; el zócalo de EPS queda como estaba en el banco (1,03 m por metro), sin fuente declarada para ese consumo. El EPS se coloca más rápido que el cerámico, así que el rendimiento aplicado queda del lado conservador (criterio de curación CERP, no dato de la fuente). CORRECCIÓN (noviembre 2026): los valores no cambian; las horas ya eran las del ítem citado. Se actualiza la cita de la edición julio 2025 a la de octubre 2026, que da los mismos valores. INCLUYE: zócalo de EPS de 7 cm y mano de obra de oficial y ayudante. NO INCLUYE: el adhesivo de montaje, que no está en la descomposición porque el banco todavía no tiene ese material (el precio computado queda por debajo del real en lo que cuesta el pegamento), ni la terminación de la pared. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Zócalo de poliestireno expandido (EPS) de 7 cm de alto colocado sobre pared terminada, con cortes a inglete en encuentros. Medido por metro lineal ejecutado. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: zócalo de EPS de 7 cm y mano de obra de oficial y ayudante.",
       "unit": "m",
-      "updatedAt": "2026-11-18T11:10:48.197Z",
+      "updatedAt": "2026-12-14T18:34:03.261Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-09-08T09:19:43.233Z",
@@ -351,5 +351,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

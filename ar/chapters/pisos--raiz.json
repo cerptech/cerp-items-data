@@ -57,8 +57,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -70,8 +70,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -83,8 +83,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -96,8 +96,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -120,9 +120,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de adoquines sobre contrapiso, adoquín de piedra natural 10x10x2cm. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Piso de adoquines sobre contrapiso, adoquín de piedra natural 10x10x2cm. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.031Z",
+      "updatedAt": "2026-12-14T19:06:30.287Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -186,8 +186,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -199,8 +199,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -212,8 +212,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -225,8 +225,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -249,9 +249,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de baldosas calcáreas de 20x20 cm para azotea, asentadas con mortero de cal reforzado sobre la superficie preparada, con junta cerrada. Medida por m2 de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: \"Coeficientes de Consumo\" de la cátedra de Organización y Conducción de Obras de la FACET, Universidad Nacional de Tucumán (documento sin fecha), ítem \"Pisos — Mosaico calcareo\", que asigna 1,00 h de oficial y 0,50 h de ayudante por m², con 1,00 m² de mosaico, 2 kg de cemento, 2,9 kg de cal y 0,025 m³ de arena gruesa. Adaptación: el cemento de la fuente en kg se pasa a bolsa de 50 kg (2 / 50 = 0,04 bolsa) y la cal en kg a bolsa de 25 kg de cal hidratada (2,9 / 25 = 0,116 bolsa). La fuente no tiene un ítem específico de azotea: se aplica el del piso de mosaico calcáreo. Para baldosa cerámica de 20x20 la misma fuente tiene otro ítem (1,20 h de oficial y 0,80 h de ayudante, 1,05 m² de baldosa, 2 kg de cemento, 2,3 kg de cal y 0,03 m³ de arena mediana), que no es el de esta partida. La fuente carga 1,00 m² de mosaico por m², sin desperdicio, y así se transcribe. Las herramientas menores (0,015 h por m²) quedan como estaban en el banco, sin fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (1,00 h de oficial y 0,65 h de ayudante; 0,0468 bolsa de cemento, 0,1952 bolsa de cal hidratada y 0,032 m³ de arena fina por m²), que no tenían una fuente que se pudiera cotejar. INCLUYE: baldosas calcáreas de 20x20 cm, mortero de asiento de cemento, cal y arena gruesa, mano de obra y herramientas menores. NO INCLUYE: contrapiso con pendiente, carpeta, aislación hidrófuga o membrana de la azotea, juntas de dilatación ni desperdicio de piezas por cortes (la fuente no lo computa). La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Piso de baldosas calcáreas de 20x20 cm para azotea, asentadas con mortero de cal reforzado sobre la superficie preparada, con junta cerrada. Medida por m2 de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: baldosas calcáreas de 20x20 cm, mortero de asiento de cemento, cal y arena gruesa, mano de obra y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.033Z",
+      "updatedAt": "2026-12-14T19:06:30.289Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -262,31 +262,31 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.54443376,
+          "quantity": 0.64601088,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.27221688,
+          "quantity": 0.32300544,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.40385265,
+          "quantity": 0.3,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.04206798,
+          "quantity": 0.03125,
           "ref": "mt-ar-arena-mediana-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.0090739,
+          "quantity": 0.01076685,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -303,8 +303,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -312,12 +312,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 18109.85
+          "value": 18380.32
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -325,12 +325,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 19350.68
+          "value": 19852.65
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -338,12 +338,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 26246.99
+          "value": 28035.64
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -351,7 +351,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 29203.47
+          "value": 31543.72
         }
       ],
       "sources": [
@@ -363,7 +363,7 @@
         },
         {
           "code": "11.03",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -373,9 +373,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de cemento alisado, rodillado o cepillado de 2,5 cm de espesor total (2 cm de mortero de base más 0,5 cm de terminación). Medida por m2 de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: \"Coeficientes de Consumo\" de la cátedra de Organización y Conducción de Obras de la FACET, Universidad Nacional de Tucumán (documento sin fecha), ítem \"Pisos — Cemento alisado (e = 2 cm.)\", que asigna 0,60 h de oficial y 0,30 h de ayudante por m², con 12 kg de cemento, 0,025 m³ de arena mediana y 0,05 kg de colorante en polvo para 2 cm de espesor. Adaptación: la fuente da un solo espesor, así que las horas se aplican sin escalar y los materiales se escalan por geometría a 2,5 cm: cemento 12 kg × 2,5 / 2 = 15 kg = 0,30 bolsa de 50 kg; arena mediana 0,025 m³ × 2,5 / 2 = 0,03125 m³ (la partida usaba arena fina; se pasa a arena mediana, que es la de la fuente). La fuente no separa la base de la terminación: el material se escala sobre el espesor total de 2,5 cm. Las herramientas menores (0,01 h por m²) quedan como estaban en el banco, sin fuente declarada. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,70 h de oficial y 0,34 h de ayudante; 0,2826 bolsa de cemento y 0,031 m³ de arena fina por m²), que no tenían una fuente que se pudiera cotejar. INCLUYE: mortero de cemento y arena mediana para 2,5 cm de espesor, terminación alisada, rodillada o cepillada, mano de obra y herramientas menores. NO INCLUYE: contrapiso, aislación hidrófuga, juntas de dilatación, endurecedor superficial ni el colorante que lleva la fuente (0,0625 kg por m² escalado a 2,5 cm), porque esta partida es sin pigmentar. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 11.03: el costo de esta partida es el del rubro «Cemento alisado» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 11.104,77 de ejecución y $ 7.005,08 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 0,907 y las de materiales por 1,346. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Piso de cemento alisado, rodillado o cepillado de 2,5 cm de espesor total (2 cm de mortero de base más 0,5 cm de terminación). Medida por m2 de superficie ejecutada. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: mortero de cemento y arena mediana para 2,5 cm de espesor, terminación alisada, rodillada o cepillada, mano de obra y herramientas menores.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.315Z",
+      "updatedAt": "2026-12-14T19:06:30.291Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -439,8 +439,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -448,12 +448,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 35014.32
+          "value": 35202.78
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -461,12 +461,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 37907.25
+          "value": 38095.71
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -474,12 +474,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 53925.3
+          "value": 54113.76
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -487,7 +487,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 60895.64
+          "value": 61084.1
         }
       ],
       "sources": [
@@ -502,9 +502,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de ladrillos comunes de 25x12x5 cm colocados de plano, con junta recta, asentados con mortero de cemento, cal y arena gruesa, con junta abierta. Medida por m2. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. Rendimiento de mano de obra y consumos: ítem \"Ladrillos comunes (e = 4,5 cm)\" del rubro Pisos de \"Coeficientes de Consumo\" de la cátedra de Organización y Conducción de Obras de la FACET, Universidad Nacional de Tucumán (documento sin fecha), que asigna 1,30 h de oficial y 0,60 h de ayudante por m², con 27 ladrillos, 1,28 kg de cemento, 2,6 kg de cal y 0,025 m³ de arena gruesa. Adaptación: el cemento se carga en bolsas de 50 kg (1,28 kg / 50 = 0,0256 bolsa) y la cal, que la fuente no especifica, como cal hidratada en bolsa de 25 kg (2,6 kg / 25 = 0,104 bolsa). La fuente no detalla la toma de la junta abierta: se toma que su mortero la incluye, y la partida no lleva un mortero de cemento aparte para las juntas. Las 0,015 h de equipos y herramientas menores no vienen de la fuente: se conservan de la versión anterior. CORRECCIÓN (noviembre 2026): estos valores reemplazan a los anteriores (0,93 h de oficial y 0,60 h de ayudante; 28 ladrillos, 0,114 bolsa de cemento, 5,78 kg de cal hidráulica y 0,042 m³ de arena fina), que no tenían una fuente que se pudiera cotejar. INCLUYE: ladrillos comunes, mortero de asiento (cemento, cal hidratada y arena gruesa), que se toma como suficiente para la junta, mano de obra de oficial y ayudante y uso de herramientas menores. NO INCLUYE: contrapiso ni carpeta de base, ni tratamiento superficial (sellador o impermeabilizante) del piso terminado. La fuente no declara la procedencia metodológica de sus rendimientos: nivel de verificación cross-check-secundario. Los precios de materiales y de mano de obra son los del banco a la fecha de cómputo de la partida, no los de la fuente del rendimiento.",
+      "text": "Piso de ladrillos comunes de 25x12x5 cm colocados de plano, con junta recta, asentados con mortero de cemento, cal y arena gruesa, con junta abierta. Medida por m2. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. INCLUYE: ladrillos comunes, mortero de asiento (cemento, cal hidratada y arena gruesa), que se toma como suficiente para la junta, mano de obra de oficial y ayudante y uso de herramientas menores. NO INCLUYE: contrapiso ni carpeta de base, ni tratamiento superficial (sellador o impermeabilizante) del piso terminado.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.039Z",
+      "updatedAt": "2026-12-14T19:06:30.296Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -568,8 +568,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -581,8 +581,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -594,8 +594,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -607,8 +607,8 @@
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -631,9 +631,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de lajas irregulares, junta tomada con concreto. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Piso de lajas irregulares, junta tomada con concreto. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:06:23.041Z",
+      "updatedAt": "2026-12-14T19:06:30.298Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -644,49 +644,49 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.2297474,
+          "quantity": 1.32900371,
           "ref": "mo-ar-oficial-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.7957189,
+          "quantity": 0.85994358,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.04514106,
+          "quantity": 0.0468,
           "ref": "mt-ar-cemento-portland-compuesto-cpc40-en-bolsa-de-50-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.18828065,
+          "quantity": 0.1952,
           "ref": "mt-ar-cal-hidratada-en-bolsa-de-25-kg",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.03086568,
+          "quantity": 0.032,
           "ref": "mt-ar-arena-fina-a-granel",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.04171669,
+          "quantity": 1.08,
           "ref": "mt-ar-mosaico-granitico-30x30-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.38582099,
+          "quantity": 0.4,
           "ref": "mt-ar-pastina-para-juntas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.01550102,
+          "quantity": 0.01675215,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -703,8 +703,8 @@
       "prices": [
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -712,12 +712,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 56651.32
+          "value": 59932.43
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -725,12 +725,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 59706.95
+          "value": 63234.69
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -738,12 +738,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 76908.06
+          "value": 81824.15
         },
         {
           "currency": "ARS",
-          "date": "2026-11",
-          "edition": "2026-11",
+          "date": "2026-12",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -751,7 +751,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 83908.44
+          "value": 89389.54
         }
       ],
       "sources": [
@@ -763,7 +763,7 @@
         },
         {
           "code": "11.13",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -773,9 +773,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso de mosaicos graniticos, en locales sanitarios. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 11.13: el costo de esta partida es el del rubro «Mosaicos graníticos 30x30cm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 27.276,81 de ejecución y $ 29.374,52 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,033 y las de materiales por 0,965. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Piso de mosaicos graniticos, en locales sanitarios. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.317Z",
+      "updatedAt": "2026-12-14T19:06:30.317Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -786,37 +786,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 0.8885776,
+          "quantity": 0.90368948,
           "ref": "mo-ar-oficial-especializado-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.53314656,
+          "quantity": 0.54221369,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.58669386,
+          "quantity": 0.5888734,
           "ref": "mt-ar-tabla-de-1x3-pulgadas-para-deck",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 13.41014544,
+          "quantity": 13.45996353,
           "ref": "mt-ar-tornillo-para-madera",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.11751212,
+          "quantity": 1.12166363,
           "ref": "mt-ar-clavadera-de-pino-de-2x2-pulgadas",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.26657328,
+          "quantity": 0.27110684,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -834,7 +834,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -842,12 +842,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 48130.97
+          "value": 48597.24
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -855,12 +855,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 50509.95
+          "value": 51016.68
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -868,12 +868,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 61612.99
+          "value": 62308.55
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -881,7 +881,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 69467.04
+          "value": 70296.18
         }
       ],
       "sources": [
@@ -893,7 +893,7 @@
         },
         {
           "code": "11.12",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -903,9 +903,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso deck-madera, bastidor clavadera cada 60 cm. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 11.12: el costo de esta partida es el del rubro «Madera semidura tipo deck» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 21.627,41 de ejecución y $ 26.503,56 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,777 y las de materiales por 0,559. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Piso deck-madera, bastidor clavadera cada 60 cm. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.317Z",
+      "updatedAt": "2026-12-14T19:06:30.321Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -964,7 +964,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -977,7 +977,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -990,7 +990,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1003,7 +1003,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1026,9 +1026,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso madera entablonada machiembrada-clavada, espesor de madera 2 cm. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Piso madera entablonada machiembrada-clavada, espesor de madera 2 cm. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-06T14:19:15.715Z",
+      "updatedAt": "2026-12-14T18:34:03.060Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1039,37 +1039,37 @@
       "bom": [
         {
           "factor": 1,
-          "quantity": 1.08927589,
+          "quantity": 0.88478718,
           "ref": "mo-ar-oficial-especializado-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.72618392,
+          "quantity": 0.58985812,
           "ref": "mo-ar-ayudante-cct-76-75",
           "role": "labor"
         },
         {
           "factor": 1,
-          "quantity": 0.87367038,
+          "quantity": 1.05,
           "ref": "mt-ar-tabla-de-madera-cepillada-10-x-120-x-2-cm",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 1.66413406,
+          "quantity": 2,
           "ref": "mt-ar-brea-en-panes",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 24.96201089,
+          "quantity": 30,
           "ref": "mt-ar-juego-de-tarugo-y-tornillo-para-piso-de-madera",
           "role": "material"
         },
         {
           "factor": 1,
-          "quantity": 0.54463794,
+          "quantity": 0.44239359,
           "ref": "mq-ar-equipos-y-herramientas-menores-por-hora-de-uso",
           "role": "machinery"
         }
@@ -1087,7 +1087,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1095,12 +1095,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 56106.45
+          "value": 56664.83
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1108,12 +1108,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 59124.31
+          "value": 59116.15
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1121,12 +1121,12 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 73387.23
+          "value": 70701.51
         },
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1134,7 +1134,7 @@
           },
           "source": "cerp",
           "sourceCode": "BOM",
-          "value": 83144.7
+          "value": 78627.22
         }
       ],
       "sources": [
@@ -1146,7 +1146,7 @@
         },
         {
           "code": "11.11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "matchedBy": "manual",
           "source": "cifras",
           "url": "https://www.cifrasonline.com.ar/costos/"
@@ -1156,9 +1156,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Piso madera tarugada-sobre  carpeta o piso liso existente, espesor de madera 2 cm. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición. Fuente del costo: Revista CIFRAS (edición 2026-11), rubro 11.11: el costo de esta partida es el del rubro «Madera parquet algarrobo e=19mm» de la tabla «Costos unitarios por rubros» del n.º 368 (noviembre de 2026): $ 27.635,02 de ejecución y $ 28.471,42 de materiales por m2, sin IVA, en zona A. Para llegar a ese costo, las cantidades de mano de obra y equipos de la descomposición se multiplicaron por 1,815 y las de materiales por 0,832. Las cantidades que menciona el texto son las de la fuente original; las de la descomposición son las ajustadas. En las otras zonas se aplican los mismos multiplicadores a las cantidades; el costo que resulta depende de la mano de obra de cada zona.",
+      "text": "Piso madera tarugada-sobre carpeta o piso liso existente, espesor de madera 2 cm. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-19T12:37:28.317Z",
+      "updatedAt": "2026-12-14T19:06:30.324Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1205,7 +1205,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1218,7 +1218,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1231,7 +1231,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1244,7 +1244,7 @@
         {
           "currency": "ARS",
           "date": "2026-11",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR",
@@ -1267,9 +1267,9 @@
       "tags": [
         "pisos"
       ],
-      "text": "Pulido de pisos. Análisis de precio unitario. Medida por m2. Precio computado desde la descomposición.",
+      "text": "Pulido de pisos. Medida por m2.",
       "unit": "m2",
-      "updatedAt": "2026-11-06T14:19:15.735Z",
+      "updatedAt": "2026-12-14T18:34:03.077Z",
       "verification": {
         "findings": [],
         "lastCheckedAt": "2026-10-06T23:05:19.910Z",
@@ -1277,5 +1277,5 @@
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

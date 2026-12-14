@@ -11,7 +11,7 @@
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-hormigon-h-17-elaborado-en-obra",
       "m": 6,
@@ -20,7 +20,7 @@
       "u": "m3"
     },
     {
-      "d": "2026-11",
+      "d": "2026-12",
       "g": [],
       "id": "wi-ar-hormigon-pobre-elaborado-en-obra",
       "m": 6,
@@ -30,5 +30,5 @@
     }
   ],
   "title": "Estructura de hormigón armado > Hormigones",
-  "version": "0.12.0"
+  "version": "0.12.1"
 }

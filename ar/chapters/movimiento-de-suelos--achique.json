@@ -29,7 +29,7 @@
         {
           "currency": "ARS",
           "date": "2026-08",
-          "edition": "2026-11",
+          "edition": "2026-12",
           "kind": "computed_from_bom",
           "scope": {
             "country": "AR"
@@ -55,13 +55,15 @@
       ],
       "text": "Achique de agua de napa o de lluvia en excavación con electrobomba sumergible de 1 HP, incluida la manguera de descarga. Medido por día de equipo en obra, que es como se contrata realmente: el achique es una tarea continua que no se mide por volumen extraído. La forma de medición es por unidad ejecutada y la forma de pago por certificado de obra mensual del rubro ejecutado. No lleva mano de obra propia: el equipo queda funcionando y lo controla el personal ya afectado a la excavación. PARTIDA DE PROVISIÓN. Es una partida de PROVISIÓN de equipo: la bomba queda funcionando y la controla el personal ya afectado a la excavación, así que no lleva mano de obra propia por diseño y no debe leerse como una partida incompleta.",
       "unit": "d",
-      "updatedAt": "2026-11-06T14:19:14.779Z",
+      "updatedAt": "2026-12-14T18:34:02.343Z",
       "verification": {
-        "findings": [],
-        "lastCheckedAt": "2026-09-08T09:19:43.233Z",
+        "findings": [
+          "stale_edition-c7a73ecd4453a082"
+        ],
+        "lastCheckedAt": "2026-12-03T03:44:12.713Z",
         "status": "auto_ok"
       }
     }
   ],
-  "version": "0.12.0"
+  "version": "0.12.1"
 }
